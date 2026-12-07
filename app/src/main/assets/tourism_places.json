@@ -1,0 +1,5975 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-13T16:51:38Z",
+    "timestamp_areas_base": "2026-11-13T10:08:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 492087623,
+  "lat": -7.5820062,
+  "lon": 110.4476957,
+  "tags": {
+    "name": "Ketep",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 591450980,
+  "lat": -7.8164513,
+  "lon": 110.3718671,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:district": "Mergangsan",
+    "addr:postcode": "55153",
+    "addr:province": "Daerah Istimewa Yogyakarta",
+    "addr:street": "Jalan Kolonel Sugiono",
+    "addr:subdistrict": "Brontokusuman",
+    "air_conditioning": "yes",
+    "fee": "yes",
+    "museum": "history",
+    "name": "Museum Perjuangan Yogyakarta",
+    "opening_hours": "Mo-Fr 07:30-16:00",
+    "operator": "Pemerintah DIY",
+    "operator:type": "government",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q12499660",
+    "wikimedia_commons": "File:Museum_perjuangan_yogyakarta.png",
+    "wikipedia": "id:Museum Perjuangan Yogyakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 1826371837,
+  "lat": -7.7991757,
+  "lon": 110.4830846,
+  "tags": {
+    "historic": "memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 1848508803,
+  "lat": -7.8012112,
+  "lon": 110.3496168,
+  "tags": {
+    "name": "Museum Kapal",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 1848508880,
+  "lat": -7.7992032,
+  "lon": 110.3538235,
+  "tags": {
+    "name": "Museum Ki Amri Yahya",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 1988467903,
+  "lat": -7.7567811,
+  "lon": 110.4072218,
+  "tags": {
+    "amenity": "school",
+    "name": "SD Perumnas",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 2000854488,
+  "lat": -7.8179393,
+  "lon": 110.3595464,
+  "tags": {
+    "fee": "no",
+    "name": "Langgeng Art Foundation",
+    "opening_hours": "Mo-Su,PH 10:00-22:00",
+    "tourism": "museum",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2000854823,
+  "lat": -7.8117665,
+  "lon": 110.3577233,
+  "tags": {
+    "name": "Ruang MES 56",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 2075141711,
+  "lat": -7.7591944,
+  "lon": 110.4817866,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Situs Arca Bugisan"
+  }
+},
+{
+  "type": "node",
+  "id": 2075196592,
+  "lat": -7.7425947,
+  "lon": 110.4697271,
+  "tags": {
+    "changing_table": "no",
+    "historic": "archaeological_site",
+    "name": "Candi Kedulan",
+    "reservation": "yes",
+    "ruins": "yes",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "toilets:wheelchair": "limited",
+    "wheelchair": "limited",
+    "wikipedia": "id:Candi Kedulan"
+  }
+},
+{
+  "type": "node",
+  "id": 2075197723,
+  "lat": -7.7623668,
+  "lon": 110.4469490,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Candi Sambisari",
+    "name:en": "Sambisari Temple",
+    "name:jv": "ꦱꦩ꧀ꦧꦶꦱꦫꦶ",
+    "religion": "hindu",
+    "tourism": "attraction",
+    "wikidata": "Q3029610",
+    "wikimedia_commons": "Category:Sambisari",
+    "wikipedia": "en:Sambisari"
+  }
+},
+{
+  "type": "node",
+  "id": 2075202491,
+  "lat": -7.7552364,
+  "lon": 110.4458063,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Kadisoka"
+  }
+},
+{
+  "type": "node",
+  "id": 2075216043,
+  "lat": -7.7779947,
+  "lon": 110.4940445,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Banyunibo",
+    "religion": "buddhist",
+    "wikidata": "Q4264442",
+    "wikipedia": "en:Banyunibo"
+  }
+},
+{
+  "type": "node",
+  "id": 2075216885,
+  "lat": -7.7740948,
+  "lon": 110.4975435,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Situs Dawangsari"
+  }
+},
+{
+  "type": "node",
+  "id": 2075220095,
+  "lat": -7.7710173,
+  "lon": 110.5040988,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Miri"
+  }
+},
+{
+  "type": "node",
+  "id": 2075225334,
+  "lat": -7.7749904,
+  "lon": 110.4807636,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Situs Watu Gudig"
+  }
+},
+{
+  "type": "node",
+  "id": 2075236646,
+  "lat": -7.8125798,
+  "lon": 110.4710755,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Situs Goa Sentono"
+  }
+},
+{
+  "type": "node",
+  "id": 2075239400,
+  "lat": -7.8102254,
+  "lon": 110.4687098,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Abang"
+  }
+},
+{
+  "type": "node",
+  "id": 2076059789,
+  "lat": -7.8333915,
+  "lon": 110.4577579,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Situs Payak"
+  }
+},
+{
+  "type": "node",
+  "id": 2076069019,
+  "lat": -7.7514278,
+  "lon": 110.4162240,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Candi Gebang",
+    "religion": "hindu",
+    "tourism": "attraction",
+    "wikidata": "Q4264639",
+    "wikimedia_commons": "Category:Candi Gebang",
+    "wikipedia": "en:Gebang"
+  }
+},
+{
+  "type": "node",
+  "id": 2076080314,
+  "lat": -7.7259823,
+  "lon": 110.4109401,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Palgading"
+  }
+},
+{
+  "type": "node",
+  "id": 2076103569,
+  "lat": -7.6698765,
+  "lon": 110.4626853,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Morangan"
+  }
+},
+{
+  "type": "node",
+  "id": 2712135831,
+  "lat": -7.7760050,
+  "lon": 110.3760650,
+  "tags": {
+    "historic": "monument",
+    "junction": "roundabout",
+    "name": "Bundaran UGM"
+  }
+},
+{
+  "type": "node",
+  "id": 2712142975,
+  "lat": -7.7738342,
+  "lon": 110.3779852,
+  "tags": {
+    "name": "Museum UGM",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 2712181349,
+  "lat": -7.8383207,
+  "lon": 110.4369468,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Gampingan"
+  }
+},
+{
+  "type": "node",
+  "id": 3202563777,
+  "lat": -7.7194046,
+  "lon": 110.4039700,
+  "tags": {
+    "historic": "monument",
+    "name": "Patung Gentan"
+  }
+},
+{
+  "type": "node",
+  "id": 3204159133,
+  "lat": -7.6883659,
+  "lon": 110.4153318,
+  "tags": {
+    "alt_name": "Candi Pustakala",
+    "historic": "archaeological_site",
+    "name": "Candi Kimpulan",
+    "name:jv": "ꦕꦤ꧀ꦝꦶꦏꦶꦩ꧀ꦥꦸꦭꦤ꧀",
+    "religion": "hindu",
+    "wikidata": "Q3056333",
+    "wikipedia": "en:Kimpulan"
+  }
+},
+{
+  "type": "node",
+  "id": 3229569961,
+  "lat": -7.8176545,
+  "lon": 110.3623894,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:street": "Jalan Mayor Jenderal Donald Isaac Panjaitan",
+    "building": "yes",
+    "name": "Cemeti - Institute for Art and Society",
+    "tourism": "gallery",
+    "website": "https://cemeti.art/",
+    "wikidata": "Q115156839"
+  }
+},
+{
+  "type": "node",
+  "id": 3279622314,
+  "lat": -7.8023154,
+  "lon": 110.3152430,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Bambu Runcing"
+  }
+},
+{
+  "type": "node",
+  "id": 3359764340,
+  "lat": -7.8082463,
+  "lon": 110.1294196,
+  "tags": {
+    "name": "Kalibiru",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3395437720,
+  "lat": -7.9210103,
+  "lon": 110.3971981,
+  "tags": {
+    "Wedang": "Uwuh",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3395885776,
+  "lat": -7.9414871,
+  "lon": 110.4248003,
+  "tags": {
+    "name": "Kebun Buah Mangunan",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3451917715,
+  "lat": -7.8455151,
+  "lon": 110.4800223,
+  "tags": {
+    "name": "Gunung Kidul Viewpoint",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3481033672,
+  "lat": -7.7043799,
+  "lon": 110.4503884,
+  "tags": {
+    "contact:phone": "+62 813 9071 9434",
+    "leisure": "park",
+    "name": "Blue Lagoon",
+    "name:id": "Pemandian Tirta Budi",
+    "tourism": "attraction",
+    "water": "lagoon"
+  }
+},
+{
+  "type": "node",
+  "id": 3521358939,
+  "lat": -7.9930229,
+  "lon": 110.3185472,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3600099387,
+  "lat": -7.8101329,
+  "lon": 110.3931203,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Situs Peninggalan Kraton Ngayogjakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 3623170401,
+  "lat": -7.7469609,
+  "lon": 110.1404652,
+  "tags": {
+    "name": "Gunung Lanang",
+    "natural": "peak",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3623170413,
+  "lat": -7.7469635,
+  "lon": 110.1404566,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3623170414,
+  "lat": -7.7471086,
+  "lon": 110.1407058,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3669681902,
+  "lat": -7.8208172,
+  "lon": 110.5961153,
+  "tags": {
+    "name": "Cilengop",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3687817125,
+  "lat": -7.6588127,
+  "lon": 110.2354482,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4012134546,
+  "lat": -7.7946327,
+  "lon": 110.3609039,
+  "tags": {
+    "name": "Purnomo Batik art group (likely scam)",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 4013846291,
+  "lat": -7.9260568,
+  "lon": 110.4314137,
+  "tags": {
+    "name": "Platform",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4013846299,
+  "lat": -7.9257826,
+  "lon": 110.4030054,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4017399580,
+  "lat": -7.5893015,
+  "lon": 110.4267068,
+  "tags": {
+    "name": "Panorama View",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4027234733,
+  "lat": -7.5830146,
+  "lon": 110.4441130,
+  "tags": {
+    "name": "Petilasan Mbah Marijan Kinahrejo",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4027234735,
+  "lat": -7.5827441,
+  "lon": 110.4449728,
+  "tags": {
+    "name": "Viewpoint Lava Solidified Merapi",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4085864187,
+  "lat": -8.1516187,
+  "lon": 110.6132584,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4085864188,
+  "lat": -8.1519415,
+  "lon": 110.6142005,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4129601389,
+  "lat": -7.7247110,
+  "lon": 110.3945549,
+  "tags": {
+    "name": "rumah jakal",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4146167277,
+  "lat": -7.8171239,
+  "lon": 110.3635790,
+  "tags": {
+    "name": "Tenda Biru Art House",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 4194971492,
+  "lat": -7.8246758,
+  "lon": 110.3548719,
+  "tags": {
+    "name": "bird market",
+    "name:fr": "Rue que je veux faire",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4212075290,
+  "lat": -7.7951105,
+  "lon": 110.3561224,
+  "tags": {
+    "name": "Walk Path",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4221035289,
+  "lat": -8.0386886,
+  "lon": 110.3482025,
+  "tags": {
+    "name": "Langse Cave",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4228245911,
+  "lat": -8.0972223,
+  "lon": 110.4347978,
+  "tags": {
+    "name": "Laut Bekah",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4269720793,
+  "lat": -8.0250163,
+  "lon": 110.5542658,
+  "tags": {
+    "name": "Goa Lawa",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4278281578,
+  "lat": -7.9261218,
+  "lon": 110.3198549,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Candi Hati Kudus Yesus",
+    "religion": "christian",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4290032798,
+  "lat": -7.8087369,
+  "lon": 110.3622219,
+  "tags": {
+    "name": "Wavang Puppets",
+    "name:en": "Wayang puppet workshop",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4303817847,
+  "lat": -7.7895593,
+  "lon": 110.5185771,
+  "tags": {
+    "name": "Batu Papal Viewpoint",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4305463639,
+  "lat": -7.8471675,
+  "lon": 110.4793346,
+  "tags": {
+    "name": "Gunungkidul",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4359484697,
+  "lat": -7.6848616,
+  "lon": 110.4694651,
+  "tags": {
+    "name": "Candi Morangan",
+    "name:ja": "Candi Morangan",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4503724247,
+  "lat": -7.9457580,
+  "lon": 110.3631794,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Peresmian Rumah Cepat Jawa Pos - TNI AL"
+  }
+},
+{
+  "type": "node",
+  "id": 4527700109,
+  "lat": -7.8156317,
+  "lon": 110.4237728,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Garuda"
+  }
+},
+{
+  "type": "node",
+  "id": 4578928802,
+  "lat": -7.8278616,
+  "lon": 110.4001498,
+  "tags": {
+    "historic": "monument",
+    "name": "Pacak Suji"
+  }
+},
+{
+  "type": "node",
+  "id": 4589206705,
+  "lat": -7.7503560,
+  "lon": 110.4225558,
+  "tags": {
+    "historic": "monument",
+    "name": "Patung Elang Jawa"
+  }
+},
+{
+  "type": "node",
+  "id": 4691760992,
+  "lat": -7.7954010,
+  "lon": 110.3773503,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Batik Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4756181021,
+  "lat": -7.8215003,
+  "lon": 110.3668668,
+  "tags": {
+    "addr:street": "Jalan Mangkuyudan",
+    "name": "Ruang Mes 56",
+    "name:de": "Ruang Mes 56",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4764587834,
+  "lat": -7.8406888,
+  "lon": 110.3764121,
+  "tags": {
+    "historic": "monument",
+    "name": "WW2 Airplane"
+  }
+},
+{
+  "type": "node",
+  "id": 4766777321,
+  "lat": -7.8023299,
+  "lon": 110.3828135,
+  "tags": {
+    "historic": "memorial",
+    "name": "Kusumanegara Cemetery"
+  }
+},
+{
+  "type": "node",
+  "id": 4769328924,
+  "lat": -7.6022222,
+  "lon": 110.4384165,
+  "tags": {
+    "name": "TLCN Jeep Tour Merapi",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4771123823,
+  "lat": -7.7872136,
+  "lon": 110.3515190,
+  "tags": {
+    "name": "Museum Pangeran Diponegoro",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4782411028,
+  "lat": -7.9203298,
+  "lon": 110.3921040,
+  "tags": {
+    "historic": "memorial",
+    "name": "Sultan family Hill top cemetery"
+  }
+},
+{
+  "type": "node",
+  "id": 4782419531,
+  "lat": -7.9560710,
+  "lon": 110.4333527,
+  "tags": {
+    "name": "Bukit Mojo (wooden lookouts)",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4782422421,
+  "lat": -7.9481254,
+  "lon": 110.4274914,
+  "tags": {
+    "name": "Bukit Tambaling (wood lookouts)",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4832034854,
+  "lat": -7.7615065,
+  "lon": 110.4742174,
+  "tags": {
+    "historic": "temple",
+    "name": "Candi Sari",
+    "religion": "buddhist",
+    "tourism": "attraction",
+    "wikidata": "Q4264437",
+    "wikimedia_commons": "Category:Candi Sari",
+    "wikipedia": "en:Sari temple"
+  }
+},
+{
+  "type": "node",
+  "id": 4844444921,
+  "lat": -8.0211000,
+  "lon": 110.3346580,
+  "tags": {
+    "name": "Warung 'Mbah Kawit'",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4859203321,
+  "lat": -7.5825631,
+  "lon": 110.4477195,
+  "tags": {
+    "name": "Bunker Kaliadem",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4923981289,
+  "lat": -7.5829232,
+  "lon": 110.4479035,
+  "tags": {
+    "name": "Bunker Kaliadem",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4934869580,
+  "lat": -7.8616038,
+  "lon": 110.4429140,
+  "tags": {
+    "name": "Puncak Bucu",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4953861122,
+  "lat": -7.9012592,
+  "lon": 110.4372592,
+  "tags": {
+    "name": "Hutan Pinus Becici",
+    "name:en": "Puncak Becici",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4957149138,
+  "lat": -7.9468447,
+  "lon": 110.4878502,
+  "tags": {
+    "name": "Air Terjun Sri Gethuk",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4957712121,
+  "lat": -7.8473979,
+  "lon": 110.3854798,
+  "tags": {
+    "addr:housenumber": "00",
+    "addr:postcode": "55191",
+    "addr:street": "Pulang Geni",
+    "name": "Tugu Garuda",
+    "operator": "Grojogan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4977885324,
+  "lat": -7.8712189,
+  "lon": 110.4590975,
+  "tags": {
+    "name": "Pinnus Pengger",
+    "name:es": "Pinnus Pengger",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5045546524,
+  "lat": -7.9270600,
+  "lon": 110.4120656,
+  "tags": {
+    "name": "Wisata Watu Goyang",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5085151623,
+  "lat": -7.6037962,
+  "lon": 110.4512542,
+  "tags": {
+    "name:ko": "The lost world castle",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5085151624,
+  "lat": -7.6039172,
+  "lon": 110.4515938,
+  "tags": {
+    "name:ko": "Hobbit town",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5088396321,
+  "lat": -7.7442122,
+  "lon": 110.2377003,
+  "tags": {
+    "historic": "castle",
+    "name:ko": "Denta of grendmother house"
+  }
+},
+{
+  "type": "node",
+  "id": 5099847324,
+  "lat": -7.7786568,
+  "lon": 110.3955580,
+  "tags": {
+    "historic": "castle",
+    "name:ko": "덴타 집"
+  }
+},
+{
+  "type": "node",
+  "id": 5174222060,
+  "lat": -7.6536613,
+  "lon": 110.3257594,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "TUGU PAHLAWAN"
+  }
+},
+{
+  "type": "node",
+  "id": 5174265891,
+  "lat": -7.7113769,
+  "lon": 110.3754724,
+  "tags": {
+    "addr:full": "KARANGLO DONOHARJO",
+    "historic": "archaeological_site",
+    "name": "CAGAR BUDAYA JOGLO"
+  }
+},
+{
+  "type": "node",
+  "id": 5177499883,
+  "lat": -7.7143320,
+  "lon": 110.4629526,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Plataran"
+  }
+},
+{
+  "type": "node",
+  "id": 5177755263,
+  "lat": -7.7343151,
+  "lon": 110.3004668,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "SUMBER MATA AIR STU SI BEDUK"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463082,
+  "lat": -7.7545052,
+  "lon": 110.4084257,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument slemant sembada",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463083,
+  "lat": -7.7539075,
+  "lon": 110.4098192,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument Dusun dero"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463084,
+  "lat": -7.7555731,
+  "lon": 110.4097183,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument sleman sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463085,
+  "lat": -7.7566065,
+  "lon": 110.4076680,
+  "tags": {
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "monument sleman sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463086,
+  "lat": -7.7501970,
+  "lon": 110.4006703,
+  "tags": {
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "Monument sleman sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463087,
+  "lat": -7.7443380,
+  "lon": 110.4017897,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument sleman sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 5201463088,
+  "lat": -7.7506852,
+  "lon": 110.4096055,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument sleman sembada",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5201793691,
+  "lat": -7.7541555,
+  "lon": 110.4104937,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen sleman sembada",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5201793692,
+  "lat": -7.7514727,
+  "lon": 110.4125045,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Karangasem",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5202247821,
+  "lat": -7.7575686,
+  "lon": 110.4074535,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument Sleman sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 5202337989,
+  "lat": -7.7399044,
+  "lon": 110.4084816,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu kakap raya"
+  }
+},
+{
+  "type": "node",
+  "id": 5202337990,
+  "lat": -7.7360212,
+  "lon": 110.4074717,
+  "tags": {
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "Pathok negoro"
+  }
+},
+{
+  "type": "node",
+  "id": 5202337991,
+  "lat": -7.7361494,
+  "lon": 110.4075046,
+  "tags": {
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "Gapura Pathok"
+  }
+},
+{
+  "type": "node",
+  "id": 5202337992,
+  "lat": -7.7506676,
+  "lon": 110.4096068,
+  "tags": {
+    "historic": "monument",
+    "name": "Gerbang karangasem",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5202586840,
+  "lat": -7.7512798,
+  "lon": 110.4160170,
+  "tags": {
+    "historic": "monument",
+    "name": "monumen peresmian cagar budaya candi gebang"
+  }
+},
+{
+  "type": "node",
+  "id": 5203525932,
+  "lat": -7.7547866,
+  "lon": 110.4094187,
+  "tags": {
+    "historic": "monument",
+    "name": "Gerbang bakung"
+  }
+},
+{
+  "type": "node",
+  "id": 5203527234,
+  "lat": -7.7512927,
+  "lon": 110.4161695,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument pemugaran candi gebang"
+  }
+},
+{
+  "type": "node",
+  "id": 5203673024,
+  "lat": -7.6883643,
+  "lon": 110.4154034,
+  "tags": {
+    "description": "Candi Kimpulan (juga dikenal sebagai candi Pustakasala) adalah sebuah peninggalan purbakala di lokasi kampus Universitas Islam Indonesia (UII) di Dusun Kimpulan, Desa Umbulmartani, Kecamatan Ngemplak, Sleman, Yogyakarta, Indonesia. Lokasi tersebut berada",
+    "historic": "monument",
+    "name": "Museum Candi kimpulan"
+  }
+},
+{
+  "type": "node",
+  "id": 5203709682,
+  "lat": -7.7501690,
+  "lon": 110.4023845,
+  "tags": {
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "Monumen peresmian Greenpark amazon"
+  }
+},
+{
+  "type": "node",
+  "id": 5203790261,
+  "lat": -7.7514456,
+  "lon": 110.4161973,
+  "tags": {
+    "historic": "monument",
+    "name": "Patung Persembahan",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5203790262,
+  "lat": -7.7359392,
+  "lon": 110.4074442,
+  "tags": {
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "Kaligrafi Islam",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "node",
+  "id": 5203790263,
+  "lat": -7.7541552,
+  "lon": 110.4105019,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Dero",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5248591817,
+  "lat": -8.1399832,
+  "lon": 110.5846518,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5369618892,
+  "lat": -7.6875271,
+  "lon": 110.4157859,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Jam UII"
+  }
+},
+{
+  "type": "node",
+  "id": 5380216213,
+  "lat": -7.7829099,
+  "lon": 110.3670713,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Yogyakarta",
+    "alt_name": "Tugu Yogyakarta",
+    "historic": "monument",
+    "memorial": "obelisk",
+    "name": "Tugu Pal Putih Yogyakarta",
+    "wikidata": "Q4273015",
+    "wikipedia": "en:Tugu Yogyakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 5452040948,
+  "lat": -7.8090394,
+  "lon": 110.5619861,
+  "tags": {
+    "name": "Luweng Sampang Watery Curtains",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5477193843,
+  "lat": -8.0011317,
+  "lon": 110.3290669,
+  "tags": {
+    "name": "Goa Jepang",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5511749322,
+  "lat": -7.8412102,
+  "lon": 110.5431527,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5518179574,
+  "lat": -7.5879068,
+  "lon": 110.4314612,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5518179587,
+  "lat": -7.5875227,
+  "lon": 110.4320507,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5598659922,
+  "lat": -7.8460828,
+  "lon": 110.4796997,
+  "tags": {
+    "name": "Bukit Bintang",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5669763821,
+  "lat": -7.8079032,
+  "lon": 110.3605495,
+  "tags": {
+    "name": "Pulo Kenanga (highest building in Tamansari, ruins)",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 5686673520,
+  "lat": -7.9216906,
+  "lon": 110.4391070,
+  "tags": {
+    "name": "Asri",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5716819421,
+  "lat": -7.5972442,
+  "lon": 110.4219884,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5922547973,
+  "lat": -7.6887938,
+  "lon": 110.3464964,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 5931440886,
+  "lat": -7.8109474,
+  "lon": 110.3588824,
+  "tags": {
+    "historic": "monument",
+    "name:it": "Rovine di terme antiche"
+  }
+},
+{
+  "type": "node",
+  "id": 5987690797,
+  "lat": -7.7725325,
+  "lon": 110.3827261,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Tugu Bunderan Stainless UNY-Kuningan"
+  }
+},
+{
+  "type": "node",
+  "id": 6021058586,
+  "lat": -8.0146003,
+  "lon": 110.3210094,
+  "tags": {
+    "name": "Sandboarding Tirto Segoro",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6276248684,
+  "lat": -7.8546774,
+  "lon": 110.3629096,
+  "tags": {
+    "name": "Redbase",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 6320428440,
+  "lat": -7.8166346,
+  "lon": 110.3864923,
+  "tags": {
+    "name": "Selfie Park Taman Pule",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 6320439722,
+  "lat": -7.8162858,
+  "lon": 110.3873388,
+  "tags": {
+    "name": "De Mata Trick Eye Museum",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 6320441978,
+  "lat": -7.8164087,
+  "lon": 110.3860422,
+  "tags": {
+    "name": "D'Walik",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 6331238236,
+  "lat": -7.7345183,
+  "lon": 110.4301689,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Pokoh"
+  }
+},
+{
+  "type": "node",
+  "id": 6331255634,
+  "lat": -7.7350492,
+  "lon": 110.4345527,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Sleman Sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 6331255635,
+  "lat": -7.7374749,
+  "lon": 110.4370946,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Sleman Sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 6331309250,
+  "lat": -7.7436068,
+  "lon": 110.4342145,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Sleman Sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 6389217874,
+  "lat": -7.8402259,
+  "lon": 110.5436814,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6403333085,
+  "lat": -7.9964664,
+  "lon": 110.6283977,
+  "tags": {
+    "historic": "mine",
+    "name": "Watu Giring",
+    "toilets:access": "yes",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6403565670,
+  "lat": -8.0098052,
+  "lon": 110.6389995,
+  "tags": {
+    "name": "Kalisuci Cave Tubing",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6429847289,
+  "lat": -7.7858078,
+  "lon": 110.4981673,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Arca Gupolo"
+  }
+},
+{
+  "type": "node",
+  "id": 6430292490,
+  "lat": -7.7699584,
+  "lon": 110.4968263,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Arca Ganesa"
+  }
+},
+{
+  "type": "node",
+  "id": 6512327885,
+  "lat": -7.5770509,
+  "lon": 110.4545067,
+  "tags": {
+    "direction": "N",
+    "name": "Titik pandang",
+    "name:en": "Bamboo viewing platforms",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6512331985,
+  "lat": -7.6004719,
+  "lon": 110.4491062,
+  "tags": {
+    "addr:city": "Sleman",
+    "addr:postcode": "55583",
+    "addr:street": "Jalan Petung Merapi",
+    "museum": "local",
+    "name": "Museum Mini Merapi Sisa Hartaku",
+    "name:en": "Volcano Museum (Mini Rest of My Treasure)",
+    "opening_hours": "Mo-Su 06:00-18:00",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q109483914"
+  }
+},
+{
+  "type": "node",
+  "id": 6512333485,
+  "lat": -7.6022985,
+  "lon": 110.4473977,
+  "tags": {
+    "addr:street": "Jalan Petung Merapi",
+    "name": "Stonehenge Merapi",
+    "opening_hours": "Mo-Su 07:30-18:00",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6535314787,
+  "lat": -7.5772649,
+  "lon": 110.4553245,
+  "tags": {
+    "name": "Klangon Hill",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6595885190,
+  "lat": -7.8009002,
+  "lon": 110.3673929,
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "name": "Gong Perdamaian",
+    "operator": "Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6596244485,
+  "lat": -7.8088476,
+  "lon": 110.3621421,
+  "tags": {
+    "name": "Batik and puppet workshop",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6596244486,
+  "lat": -7.8087580,
+  "lon": 110.3621185,
+  "tags": {
+    "name": "Puppet workshop",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6596889692,
+  "lat": -7.8100524,
+  "lon": 110.3592071,
+  "tags": {
+    "fee": "yes",
+    "name": "Taman Sari Water Castle",
+    "opening_hours": "Mo-Su 09:00-15:00",
+    "tourism": "museum",
+    "wikidata": "Q3135945",
+    "wikipedia": "id:Taman Sari Yogyakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 6611417897,
+  "lat": -7.8009997,
+  "lon": 110.3677325,
+  "tags": {
+    "name": "Peraga Observatorium",
+    "operator": "Taman Pintar Yogyakarta",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6611450846,
+  "lat": -7.8009251,
+  "lon": 110.3676488,
+  "tags": {
+    "name": "Katrol Taman Pintar",
+    "operator": "Katrol Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6611458948,
+  "lat": -7.8009366,
+  "lon": 110.3676055,
+  "tags": {
+    "name": "Dinding Berdendang Taman Pintar",
+    "operator": "Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6611458949,
+  "lat": -7.8009991,
+  "lon": 110.3673480,
+  "tags": {
+    "name": "Prasasti Tapak Presiden",
+    "operator": "Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6611458950,
+  "lat": -7.8009472,
+  "lon": 110.3673909,
+  "tags": {
+    "name": "Air Laminer Taman Pintar",
+    "operator": "Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6611458951,
+  "lat": -7.8012249,
+  "lon": 110.3677222,
+  "tags": {
+    "name": "Roket",
+    "operator": "Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6611458952,
+  "lat": -7.8010456,
+  "lon": 110.3675572,
+  "tags": {
+    "name": "Parabola Berbisik",
+    "operator": "Taman Pintar",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6693682201,
+  "lat": -8.0964033,
+  "lon": 110.4351139,
+  "tags": {
+    "name": "Pantai Kesirat",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6781069394,
+  "lat": -7.8103543,
+  "lon": 110.3932221,
+  "tags": {
+    "name": "Situs Warungboto",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6954551494,
+  "lat": -8.0268752,
+  "lon": 110.3461427,
+  "tags": {
+    "name": "Bukit Paralayang Watuguprit",
+    "name:en": "Watuguprit Paralayang Hill",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7097841489,
+  "lat": -7.8196860,
+  "lon": 110.3433389,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:housenumber": "3",
+    "addr:postcode": "55181",
+    "addr:street": "Jalan Keloran - Nitiprayan",
+    "internet_access": "wlan",
+    "name": "Galeri Lorong",
+    "name:en": "Gallery Lorong",
+    "opening_hours": "Tu-Sa 11:00-17:00",
+    "phone": "+62 274 4283089",
+    "tourism": "museum",
+    "website": "https://galerilorong.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7106574985,
+  "lat": -7.8122685,
+  "lon": 110.3430449,
+  "tags": {
+    "addr:housenumber": "no 88",
+    "addr:postcode": "55182",
+    "addr:street": "Jalan Keloran - Nitiprayan",
+    "name": "bale banjar sangkring art space",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "tourism": "museum",
+    "website": "https://www.sangkringart.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7175170885,
+  "lat": -7.7987006,
+  "lon": 110.4167339,
+  "tags": {
+    "historic": "monument",
+    "name": "Garuda STTA"
+  }
+},
+{
+  "type": "node",
+  "id": 7196730585,
+  "lat": -7.8697718,
+  "lon": 110.4589453,
+  "tags": {
+    "name": "Plennger Pain Forest",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8070504232,
+  "lat": -7.9305908,
+  "lon": 110.4311357,
+  "tags": {
+    "name": "Seribu Batu Rumah Hobbit",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8070504243,
+  "lat": -7.9282290,
+  "lon": 110.4364402,
+  "tags": {
+    "name": "Songgo Langit",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8070504267,
+  "lat": -7.9210551,
+  "lon": 110.4354200,
+  "tags": {
+    "name": "Hutan Pinus Asri",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8070564585,
+  "lat": -7.9004206,
+  "lon": 110.4344128,
+  "tags": {
+    "name": "Becici",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8219690283,
+  "lat": -7.7999084,
+  "lon": 110.1234788,
+  "tags": {
+    "name": "Bukit Wisata Pulepayung",
+    "operator": "Pulepayung",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8241934034,
+  "lat": -7.8059053,
+  "lon": 110.1281726,
+  "tags": {
+    "name": "Wisata Alam Kalibiru",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8241934035,
+  "lat": -7.8000533,
+  "lon": 110.1221954,
+  "tags": {
+    "name": "Pulepayung",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8242289488,
+  "lat": -7.8225567,
+  "lon": 110.1243933,
+  "tags": {
+    "name": "Bukit Jangkang",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8244428814,
+  "lat": -7.8614166,
+  "lon": 110.0753512,
+  "tags": {
+    "name": "Gunung Suru Sukorini",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8331220784,
+  "lat": -8.0230153,
+  "lon": 110.3331285,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 8373804747,
+  "lat": -7.7842412,
+  "lon": 110.5112547,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8395855553,
+  "lat": -7.9261585,
+  "lon": 110.4309128,
+  "tags": {
+    "name": "Hutan Pinus Sari",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8462958285,
+  "lat": -7.9138987,
+  "lon": 110.4355259,
+  "tags": {
+    "name": "Bukit Lintang Sewu",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8462958293,
+  "lat": -7.9148280,
+  "lon": 110.4355774,
+  "tags": {
+    "name": "Bukit Lintang Sewu",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8493661769,
+  "lat": -7.6298933,
+  "lon": 110.3397774,
+  "tags": {
+    "name": "Grojogan Watu Purbo",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8806522027,
+  "lat": -7.7223874,
+  "lon": 110.3530547,
+  "tags": {
+    "name": "Asram edupark",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 8890288200,
+  "lat": -8.0009452,
+  "lon": 110.3285859,
+  "tags": {
+    "name": "Puncak Goa Jepang",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8901436840,
+  "lat": -7.6466039,
+  "lon": 110.1855315,
+  "tags": {
+    "name": "360⁰",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8906533211,
+  "lat": -7.9503279,
+  "lon": 110.4720918,
+  "tags": {
+    "name": "Lepo Waterfall",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 8915359629,
+  "lat": -7.5929173,
+  "lon": 110.4244137,
+  "tags": {
+    "name": "Taman Gardu Pandang",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9394006106,
+  "lat": -7.7768932,
+  "lon": 110.3876086,
+  "tags": {
+    "historic": "monument",
+    "name": "Patung Kembara UNY"
+  }
+},
+{
+  "type": "node",
+  "id": 9465017196,
+  "lat": -8.0023090,
+  "lon": 110.3285972,
+  "tags": {
+    "name": "Puncak Kayangan",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9465285630,
+  "lat": -8.0108729,
+  "lon": 110.2921229,
+  "tags": {
+    "name": "Laguna Depok",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 9491384155,
+  "lat": -7.7123502,
+  "lon": 110.2069444,
+  "tags": {
+    "name": "Puncak Kleco",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9515922834,
+  "lat": -7.8655007,
+  "lon": 110.3215703,
+  "tags": {
+    "name": "Edum Park Tegaldowo",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 9574658377,
+  "lat": -7.8130962,
+  "lon": 110.6153654,
+  "tags": {
+    "name": "Green Village Gendongsari",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9605207535,
+  "lat": -7.7725927,
+  "lon": 110.1123089,
+  "tags": {
+    "name": "Gunung Seplawan",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9750683378,
+  "lat": -7.7824390,
+  "lon": 110.3754535,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:street": "Jalan Cik Ditiro",
+    "museum": "military",
+    "name": "Museum Pusat TNI AD \"Dharma Wiratama\"",
+    "operator": "TNI AD",
+    "operator:type": "government_facility-public",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q12499663",
+    "wikimedia_commons": "Category:Dharma Wiratama Museum",
+    "wikipedia": "en:Dharma Wiratama Museum"
+  }
+},
+{
+  "type": "node",
+  "id": 9805402323,
+  "lat": -7.8450809,
+  "lon": 110.3349721,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Kasongan"
+  }
+},
+{
+  "type": "node",
+  "id": 9811828873,
+  "lat": -7.8285498,
+  "lon": 110.4411039,
+  "tags": {
+    "name": "Kids Fun",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 9814102012,
+  "lat": -7.7892837,
+  "lon": 110.3660322,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Stasiun Yogyakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 9821593224,
+  "lat": -7.7745954,
+  "lon": 110.4548516,
+  "tags": {
+    "direction": "-90",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "Syukur Pembukaan SMP Eksperimental Mangunan"
+  }
+},
+{
+  "type": "node",
+  "id": 9821593225,
+  "lat": -7.7746163,
+  "lon": 110.4550506,
+  "tags": {
+    "direction": "90",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "Syukur Pembukaan SD & TK Eksperimental Mangunan"
+  }
+},
+{
+  "type": "node",
+  "id": 9835182042,
+  "lat": -7.8002901,
+  "lon": 110.3259596,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Pal Gamping"
+  }
+},
+{
+  "type": "node",
+  "id": 9837653402,
+  "lat": -7.7876188,
+  "lon": 110.3762419,
+  "tags": {
+    "historic": "monument",
+    "name": "Monument Serbuan Kotabaru"
+  }
+},
+{
+  "type": "node",
+  "id": 9837661568,
+  "lat": -7.8115257,
+  "lon": 110.3639968,
+  "tags": {
+    "historic": "monument",
+    "name": "Gapura Langenastran Lor Alun Alun Kidul Yogyakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 9852935540,
+  "lat": -7.9503286,
+  "lon": 110.5861899,
+  "tags": {
+    "addr:street": "Budaran Siyono",
+    "historic": "monument",
+    "name": "Tugu Tobong Gamping Bunderan Siyono"
+  }
+},
+{
+  "type": "node",
+  "id": 9867149917,
+  "lat": -7.7942302,
+  "lon": 110.3650110,
+  "tags": {
+    "name": "Freedom Batik Art Exposition",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 9895186814,
+  "lat": -7.6015107,
+  "lon": 110.4358486,
+  "tags": {
+    "name": "Jembatan & Talang Plunyon Kalikuning",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9914393337,
+  "lat": -7.8543629,
+  "lon": 110.3040364,
+  "tags": {
+    "name": "Galeri Kahangnan",
+    "opening_hours": "Tu-Su 10:00-17:00",
+    "phone": "+62 896-2440-3563",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9989782453,
+  "lat": -7.7246920,
+  "lon": 110.4830239,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/KaliOpak",
+    "contact:instagram": "tujuhbulan",
+    "name": "Kali Opak 7 Bulan",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 10010351664,
+  "lat": -7.7904143,
+  "lon": 110.3684772,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Adipura"
+  }
+},
+{
+  "type": "node",
+  "id": 10012513456,
+  "lat": -7.7604908,
+  "lon": 110.4329147,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu batas Stan 1940"
+  }
+},
+{
+  "type": "node",
+  "id": 10020006010,
+  "lat": -7.7520157,
+  "lon": 110.4914556,
+  "tags": {
+    "amenity": "place_of_worship",
+    "image": "https://photos.app.goo.gl/QrLghUk3a2avKP6k6",
+    "name": "Candi Prambanan",
+    "name:en": "Prambanan Temple",
+    "religion": "hindu",
+    "tourism": "attraction",
+    "url": "https://youtu.be/TLvYNVrx5zM?si=rVfNzAUuEa7rNOc5",
+    "wikidata": "Q47721",
+    "wikipedia": "pl:Prambanan"
+  }
+},
+{
+  "type": "node",
+  "id": 10030873544,
+  "lat": -7.9683871,
+  "lon": 110.7083534,
+  "tags": {
+    "name": "Sawah Kerjo",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10032747323,
+  "lat": -7.6449428,
+  "lon": 110.4149273,
+  "tags": {
+    "access": "yes",
+    "addr:street": "Jl. Nara Kupu, Pandanpuro, Hargobinangun, Sleman, Yogyakarta",
+    "alt_name": "Nara Kupu Jogja",
+    "amenity": "toilets",
+    "branch": "Jogja",
+    "changing_table": "yes",
+    "contact:facebook": "https://www.facebook.com/NaraKupuJogja",
+    "contact:instagram": "Nara_Kupu_Jogja",
+    "contact:tiktok": "https://tiktok.com/narakupujogja",
+    "kids_area": "yes",
+    "kids_area:outdoor": "yes",
+    "mobile": "+62 812-3456-6272",
+    "name": "Nara Kupu Village",
+    "nohousenumber": "yes",
+    "operator": "Nara Kupu Village",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:gpn_debit": "yes",
+    "reservation": "yes",
+    "toilets": "yes",
+    "tourism": "theme_park",
+    "website": "https://narakupuvillage.com",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 10068073131,
+  "lat": -7.7220982,
+  "lon": 110.3612894,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Patung Denggung"
+  }
+},
+{
+  "type": "node",
+  "id": 10075081985,
+  "lat": -8.1060324,
+  "lon": 110.4622030,
+  "tags": {
+    "name": "Teras Kaca",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10095020182,
+  "lat": -7.8072209,
+  "lon": 110.4619474,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "Tugu Bhineka Tunggal Ika"
+  }
+},
+{
+  "type": "node",
+  "id": 10173231153,
+  "lat": -7.8084912,
+  "lon": 110.3629211,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:housenumber": "No.1",
+    "addr:postcode": "55133",
+    "addr:street": "Jl. Magangan Kulon No.1, Patehan, Kecamatan Kraton, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55133",
+    "name": "Museum Sidik Martowidjojo",
+    "phone": "+62 274 4155 50",
+    "tourism": "museum",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10206975117,
+  "lat": -7.9204079,
+  "lon": 110.3957947,
+  "tags": {
+    "historic": "monument",
+    "name": "Royal Tombs of Imogiri"
+  }
+},
+{
+  "type": "node",
+  "id": 10281561688,
+  "lat": -7.6882076,
+  "lon": 110.4147306,
+  "tags": {
+    "addr:city": "Sleman",
+    "addr:street": "Boulevard UII",
+    "museum": "history",
+    "name": "Museum UII",
+    "operator": "Universitas Islam Indonesia",
+    "operator:type": "university",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q115804389"
+  }
+},
+{
+  "type": "node",
+  "id": 10281729744,
+  "lat": -7.7723253,
+  "lon": 110.3790753,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55281",
+    "addr:street": "Jalan Bhineka Tunggal Ika",
+    "museum": "archaeological",
+    "name": "Mandala Majapahit UGM",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Fakultas Ilmu Budaya UGM",
+    "operator:type": "university",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q115805683"
+  }
+},
+{
+  "type": "node",
+  "id": 10281931441,
+  "lat": -7.7806873,
+  "lon": 110.3749667,
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "addr:postcode": "55223",
+    "addr:street": "Jalan Cik Di Tiro",
+    "museum": "history",
+    "name": "Museum RS Mata Dr Yap Prawirohusodo",
+    "operator": "RS Mata Dr Yap",
+    "operator:type": "association",
+    "tactile_paving": "yes",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q97374410",
+    "wikimedia_commons": "Category:Museum Rumah Sakit Mata Dr. Yap"
+  }
+},
+{
+  "type": "node",
+  "id": 10285928287,
+  "lat": -7.8213922,
+  "lon": 110.3418794,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:housenumber": "Jalan Kebayan No. 5",
+    "name": "RuangDalam Art House",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 10302018234,
+  "lat": -7.6074620,
+  "lon": 110.4211048,
+  "tags": {
+    "name": "Suraloka Interactive Zoo",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "node",
+  "id": 10302177858,
+  "lat": -7.6877751,
+  "lon": 110.3733915,
+  "tags": {
+    "name": "Obelix Village",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10561649222,
+  "lat": -7.8003718,
+  "lon": 110.4068913,
+  "tags": {
+    "air_conditioning": "yes",
+    "charge": "30000 IDR",
+    "email": "dpad@jogjaprov.go.id",
+    "fee": "yes",
+    "museum": "history",
+    "name": "Diorama Arsip Jogja",
+    "opening_hours": "Tu-Su 09:00-16:00",
+    "operator": "Dinas Perpustakaan dan Arsip Daerah",
+    "operator:type": "government",
+    "phone": "+62 274-5018820",
+    "tourism": "museum",
+    "website": "https://arsipjogja.id"
+  }
+},
+{
+  "type": "node",
+  "id": 10581035973,
+  "lat": -7.7352982,
+  "lon": 110.2317116,
+  "tags": {
+    "historic": "monument",
+    "inscription": "Tugu Selamat Datang di Desa Wisata Diro, Sendangmulyo, Minggir, Sleman",
+    "name": "Tugu Desa Wisata Diro"
+  }
+},
+{
+  "type": "node",
+  "id": 10582435210,
+  "lat": -7.7390793,
+  "lon": 110.2373875,
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Wiranara"
+  }
+},
+{
+  "type": "node",
+  "id": 10609419823,
+  "lat": -7.6578326,
+  "lon": 110.1484757,
+  "tags": {
+    "addr:city": "Tritis, Ngargosari, Samigaluh, Kulon Progo",
+    "addr:postcode": "55673",
+    "name": "PUNCAK WIDOSARI",
+    "natural": "peak",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10648216345,
+  "lat": -7.8101354,
+  "lon": 110.3589840,
+  "tags": {
+    "historic": "castle",
+    "name": "Water castle Tamansari",
+    "opening_hours": "Mo-Su 09:00-15:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10687593285,
+  "lat": -8.1213610,
+  "lon": 110.5146370,
+  "tags": {
+    "name": "Ngrenehan",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10774607747,
+  "lat": -7.8000614,
+  "lon": 110.3532393,
+  "tags": {
+    "name": "Jogja National Museum",
+    "name:id": "Museum Nasional Jogja",
+    "tourism": "museum",
+    "wikidata": "Q16766372",
+    "wikipedia": "en:Jogja National Museum"
+  }
+},
+{
+  "type": "node",
+  "id": 10774907815,
+  "lat": -7.8054562,
+  "lon": 110.3784127,
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:housenumber": "31",
+    "addr:postcode": "55151",
+    "addr:street": "Jalan Taman Siswa",
+    "museum": "person",
+    "name": "Museum Dewantara Kirti Griya",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 10845033612,
+  "lat": -7.7802679,
+  "lon": 110.2923519,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Sembuh Lor"
+  }
+},
+{
+  "type": "node",
+  "id": 10965465707,
+  "lat": -7.9597565,
+  "lon": 110.4405654,
+  "tags": {
+    "name": "Bukit Panguk Kediwung - sunrise",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11338948962,
+  "lat": -7.7745254,
+  "lon": 110.4551583,
+  "tags": {
+    "direction": "190",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "Syukur Pemberkatan Kompleks Sekolah Eksperimental Mangunan"
+  }
+},
+{
+  "type": "node",
+  "id": 11341202005,
+  "lat": -7.8009419,
+  "lon": 110.3642119,
+  "tags": {
+    "name": "Museum Istana Yogyakarta",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 11496031049,
+  "lat": -7.8717893,
+  "lon": 110.3535169,
+  "tags": {
+    "name": "Leksa Ganesha Batik",
+    "name:jv": "꧋ꦊꦏ꧀ꦱꦒꦤꦺꦱ꧀ꦲꦧꦠꦶꦏ꧀",
+    "note": "workshop in the morning only",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 11549942982,
+  "lat": -7.6462747,
+  "lon": 110.4276601,
+  "tags": {
+    "name": "Pintu Masuk Ledok Sambi",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 11908280169,
+  "lat": -7.5881923,
+  "lon": 110.4241552,
+  "tags": {
+    "name:fr": "Point de départ pour le Merapi",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11978993669,
+  "lat": -7.5926031,
+  "lon": 110.4249857,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12003231019,
+  "lat": -7.6380708,
+  "lon": 110.4582379,
+  "tags": {
+    "description": "Museum berisi peninggalan dari dampak erupsi Gunung Merapi tahun 2010.",
+    "fee": "no",
+    "museum": "local",
+    "name": "Museum Kampung Hilang",
+    "tourism": "museum",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12022673171,
+  "lat": -7.8188868,
+  "lon": 110.3647112,
+  "tags": {
+    "name": "Tirtodipuran Link Building B",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 12150092493,
+  "lat": -7.7898841,
+  "lon": 110.3631730,
+  "tags": {
+    "access": "yes",
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 12375008605,
+  "lat": -7.8760586,
+  "lon": 110.2055924,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Pensil"
+  }
+},
+{
+  "type": "node",
+  "id": 12583061783,
+  "lat": -7.8300281,
+  "lon": 110.3802801,
+  "tags": {
+    "historic": "memorial",
+    "name": "Tunggal Cipta Trus Nyawiji"
+  }
+},
+{
+  "type": "node",
+  "id": 12634843103,
+  "lat": -7.7229219,
+  "lon": 110.1274591,
+  "tags": {
+    "ele": "780",
+    "name": "Gunung Gajah",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12730433279,
+  "lat": -7.8064917,
+  "lon": 110.2364793,
+  "tags": {
+    "description": "Stasiun untuk trem wisata di dalam area Gamplong Studio",
+    "name": "Stasiun Trem Gamplong Studio",
+    "public_transport": "stop_position",
+    "railway": "tram_stop",
+    "tourism": "attraction",
+    "tram": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12744354825,
+  "lat": -7.9400118,
+  "lon": 110.2390177,
+  "tags": {
+    "historic": "memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 12744354826,
+  "lat": -7.9385513,
+  "lon": 110.2469678,
+  "tags": {
+    "historic": "memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 12854824626,
+  "lat": -7.7679413,
+  "lon": 110.3850592,
+  "tags": {
+    "historic": "memorial",
+    "name": "Tugu FKH dan Fapet"
+  }
+},
+{
+  "type": "node",
+  "id": 12863951133,
+  "lat": -7.7262982,
+  "lon": 110.2685187,
+  "tags": {
+    "historic": "memorial",
+    "material": "concrete",
+    "name": "Situs tembok bangunan bekas Pabrik Gula Sendangpitoe"
+  }
+},
+{
+  "type": "node",
+  "id": 13075865006,
+  "lat": -7.9148108,
+  "lon": 110.5775522,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Patung Jenderal Besar Soedirman"
+  }
+},
+{
+  "type": "node",
+  "id": 13077727709,
+  "lat": -7.9403002,
+  "lon": 110.2339226,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Simpang Brosot"
+  }
+},
+{
+  "type": "node",
+  "id": 13096859971,
+  "lat": -7.5971252,
+  "lon": 110.3982021,
+  "tags": {
+    "name": "火山熔岩Gubug Merapi Arum Sari",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13311302736,
+  "lat": -7.7354424,
+  "lon": 110.3629005,
+  "tags": {
+    "castle_type": "railway_station",
+    "disused:railway": "halt",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Eks Halte Mlati",
+    "public_transport": "station",
+    "train": "no",
+    "wikidata": "Q19726191"
+  }
+},
+{
+  "type": "node",
+  "id": 13356946491,
+  "lat": -7.7827874,
+  "lon": 110.3751800,
+  "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "Monumen Tentara Keamanan Rakyat"
+  }
+},
+{
+  "type": "node",
+  "id": 13431151873,
+  "lat": -7.7881840,
+  "lon": 110.3715672,
+  "tags": {
+    "historic": "monument",
+    "name": "Sanapati Monument",
+    "name:id": "Monumen Sanapati"
+  }
+},
+{
+  "type": "node",
+  "id": 13476224866,
+  "lat": -7.7013283,
+  "lon": 110.3487032,
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu Sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 13476224867,
+  "lat": -7.7011297,
+  "lon": 110.3486443,
+  "tags": {
+    "historic": "monument",
+    "name": "Sleman Sembada"
+  }
+},
+{
+  "type": "node",
+  "id": 13511606566,
+  "lat": -7.8738824,
+  "lon": 110.1122319,
+  "tags": {
+    "castle_type": "railway_station",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Eks Stasiun Pakualam"
+  }
+},
+{
+  "type": "node",
+  "id": 13519555058,
+  "lat": -7.7407186,
+  "lon": 110.3623133,
+  "tags": {
+    "historic": "memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 13519591016,
+  "lat": -7.7199633,
+  "lon": 110.3553487,
+  "tags": {
+    "castle_type": "railway_station",
+    "disused:railway": "station",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Eks Stasiun Beran",
+    "train": "no",
+    "wikidata": "Q17999342"
+  }
+},
+{
+  "type": "node",
+  "id": 13666775627,
+  "lat": -7.8643330,
+  "lon": 110.2306412,
+  "tags": {
+    "historic": "memorial",
+    "material": "concrete",
+    "name": "Tugu Garda Anom Rt 36"
+  }
+},
+{
+  "type": "node",
+  "id": 13812936483,
+  "lat": -7.9586548,
+  "lon": 110.4296151,
+  "tags": {
+    "name": "Kedung Parangan",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 13838851675,
+  "lat": -7.7704411,
+  "lon": 110.3753765,
+  "tags": {
+    "name": "Bio-Paleoanthropology Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 13850347539,
+  "lat": -7.7621508,
+  "lon": 110.3780666,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 13954888973,
+  "lat": -7.8012476,
+  "lon": 110.3649326,
+  "tags": {
+    "historic": "memorial",
+    "name": "Tugu Nol Yogyakarta"
+  }
+},
+{
+  "type": "node",
+  "id": 13970926102,
+  "lat": -8.0218108,
+  "lon": 110.3419489,
+  "tags": {
+    "name:en": "Obelix Sea View Sunset spot",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13997680760,
+  "lat": -7.8630675,
+  "lon": 110.4694623,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13999836374,
+  "lat": -7.9797309,
+  "lon": 110.2135888,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13999845475,
+  "lat": -7.6458198,
+  "lon": 110.1860456,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13999907709,
+  "lat": -7.6468024,
+  "lon": 110.1858871,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 14006023176,
+  "lat": -8.1643526,
+  "lon": 110.7913486,
+  "tags": {
+    "name": "Bengawan Solo Purba",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 14006037836,
+  "lat": -7.8415631,
+  "lon": 110.4845991,
+  "tags": {
+    "name": "Picniq",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 14211235381,
+  "lat": -7.6001167,
+  "lon": 110.4292445,
+  "tags": {
+    "name": "Museum Anaia dan Alisha",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 110996272,
+  "center": {
+    "lat": -7.8056602,
+    "lon": 110.3962489
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:housenumber": "2",
+    "addr:postcode": "55171",
+    "addr:street": "Jalan Kebun Raya",
+    "email": "info@gembiralokazoo.com",
+    "fee": "yes",
+    "name": "Kebun Binatang Gembira Loka",
+    "name:en": "Gembira Loka Zoo",
+    "opening_hours": "Mo-Su 07:30-17:00",
+    "phone": "+62 274 373861",
+    "tourism": "zoo",
+    "website": "https://gembiralokazoo.com/",
+    "wikidata": "Q13093132",
+    "wikimedia_commons": "Category:Gembira Loka Zoo",
+    "wikipedia": "en:Gembira Loka Zoo"
+  }
+},
+{
+  "type": "way",
+  "id": 120381029,
+  "center": {
+    "lat": -7.7496182,
+    "lon": 110.3696356
+  },
+  "tags": {
+    "building": "yes",
+    "building:roof": "concrete",
+    "building:use": "education",
+    "height": "1",
+    "historic": "monument",
+    "landmark": "yes",
+    "name": "Monumen Jogja Kembali",
+    "short_name": "Monjali",
+    "tourism": "museum",
+    "wikidata": "Q12499652",
+    "wikimedia_commons": "Category:Monumen Jogja Kembali",
+    "wikipedia": "id:Museum Monumen Yogya Kembali"
+  }
+},
+{
+  "type": "way",
+  "id": 121240765,
+  "center": {
+    "lat": -7.7995361,
+    "lon": 110.3762176
+  },
+  "tags": {
+    "access": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "landuse": "residential",
+    "name": "Pura Pakualaman",
+    "wikidata": "Q3177663",
+    "wikipedia": "id:Pakualaman"
+  }
+},
+{
+  "type": "way",
+  "id": 122965970,
+  "center": {
+    "lat": -7.8054634,
+    "lon": 110.3626560
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "unreinforced_masonry",
+    "building:walls": "brick",
+    "fee": "yes",
+    "name": "Museum Kereta Karaton",
+    "opening_hours": "Tu-Su 08:00-15:00; Sa 08:00-12:00",
+    "tourism": "museum",
+    "wikidata": "Q109483663",
+    "wikimedia_commons": "Category:Museum Wahanarata",
+    "wikipedia": "nl:Koetsenmuseum (Jogjakarta)"
+  }
+},
+{
+  "type": "way",
+  "id": 123631553,
+  "center": {
+    "lat": -7.8018590,
+    "lon": 110.3744042
+  },
+  "tags": {
+    "building": "yes",
+    "building:roof": "tile",
+    "name": "Museum Biologi Sultan Agung",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 188171415,
+  "center": {
+    "lat": -7.8085746,
+    "lon": 110.3698076
+  },
+  "tags": {
+    "name": "Purawisata",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 191907719,
+  "center": {
+    "lat": -7.7827665,
+    "lon": 110.3963433
+  },
+  "tags": {
+    "addr:housenumber": "167",
+    "addr:postcode": "55281",
+    "addr:street": "Jalan Laksda Adisucipto",
+    "air_conditioning": "yes",
+    "contact:facebook": "https://www.facebook.com/MaestroAffandiKoesoema",
+    "contact:instagram": "affandi_museum",
+    "contact:twitter": "@affandimuseum",
+    "email": "affandimuseum@yahoo.com",
+    "fax": "+62 274 562593",
+    "image": "https://upload.wikimedia.org/wikipedia/id/a/a1/Museum_Affandi.JPG",
+    "museum": "art",
+    "name": "Affandi Museum",
+    "name:id": "Museum Affandi",
+    "name:jv": "Musiyum Affandi",
+    "opening_hours": "Mo-Su 09:00-16:00",
+    "payment:cash": "yes",
+    "phone": "+62 882-3226-7949",
+    "reservation": "yes",
+    "tactile_paving": "yes",
+    "tourism": "museum",
+    "website": "https://www.affandi.org/",
+    "wheelchair": "limited",
+    "wikidata": "Q4688864",
+    "wikipedia": "id:Museum Affandi"
+  }
+},
+{
+  "type": "way",
+  "id": 201276650,
+  "center": {
+    "lat": -8.0092878,
+    "lon": 110.3021438
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Museum Gumuk Pasir Parangtritis",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 216214440,
+  "center": {
+    "lat": -7.8295412,
+    "lon": 110.3978795
+  },
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Royal Cemetery Kotagede",
+    "name:id": "Makam Raja-Raja Mataram Kotagede",
+    "opening_hours": "Su-Mo,Th 09:00-13:00; Fr 13:00-16:00",
+    "religion": "muslim",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 216414762,
+  "center": {
+    "lat": -7.8164247,
+    "lon": 110.3718621
+  },
+  "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "landuse": "recreation_ground",
+    "name": "MusPer",
+    "wikidata": "Q12499660",
+    "wikipedia": "id:Museum Perjuangan Yogyakarta"
+  }
+},
+{
+  "type": "way",
+  "id": 273193684,
+  "center": {
+    "lat": -7.8044709,
+    "lon": 110.3564181
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "bastion",
+    "historic": "fort",
+    "image": "https://photos.app.goo.gl/YM4H96qLyneCcqME9",
+    "name": "Pojok Beteng Lor",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 301867503,
+  "center": {
+    "lat": -7.9911841,
+    "lon": 110.2269068
+  },
+  "tags": {
+    "name": "Pantai Kwaru",
+    "name:en": "Kwaru Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 301867696,
+  "center": {
+    "lat": -7.9898945,
+    "lon": 110.2230211
+  },
+  "tags": {
+    "name": "Pantai Baru",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 301868884,
+  "center": {
+    "lat": -7.9165301,
+    "lon": 110.0761782
+  },
+  "tags": {
+    "name": "Pantai Glagah",
+    "name:en": "Glagah Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310360780,
+  "center": {
+    "lat": -8.1463072,
+    "lon": 110.5994920
+  },
+  "tags": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Krakal_Beach%2C_Gunung_Kidul%2C_Yogyakarta.JPG",
+    "name": "Pantai Sarangan",
+    "name:en": "Sarangan Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310361685,
+  "center": {
+    "lat": -8.1289130,
+    "lon": 110.5488438
+  },
+  "tags": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Baron_Beach_Gunung_Kidul.jpg",
+    "name": "Pantai Baron",
+    "name:en": "Baron Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310361805,
+  "center": {
+    "lat": -8.1334704,
+    "lon": 110.5541395
+  },
+  "tags": {
+    "name": "Pantai Kukup",
+    "name:en": "Kukup Beach",
+    "natural": "beach",
+    "surface": "sand",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310362416,
+  "center": {
+    "lat": -8.1471582,
+    "lon": 110.6078605
+  },
+  "tags": {
+    "name": "Pantai Sundak",
+    "name:en": "Sundak Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310370325,
+  "center": {
+    "lat": -8.1369059,
+    "lon": 110.5667744
+  },
+  "tags": {
+    "name": "Pantai Sepanjang",
+    "name:en": "Sepanjang Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310371252,
+  "center": {
+    "lat": -8.1381047,
+    "lon": 110.5775814
+  },
+  "tags": {
+    "name": "Pantai Drini",
+    "name:en": "Drini Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310371954,
+  "center": {
+    "lat": -8.1498757,
+    "lon": 110.6111925
+  },
+  "tags": {
+    "name": "Pantai Indrayanti",
+    "name:en": "Indrayanti Beach",
+    "natural": "beach",
+    "tourism": "attraction",
+    "wikidata": "Q12502883",
+    "wikipedia": "id:Pantai Pulang Sawal"
+  }
+},
+{
+  "type": "way",
+  "id": 310372811,
+  "center": {
+    "lat": -8.1555158,
+    "lon": 110.6216017
+  },
+  "tags": {
+    "name": "Pantai Pok Tunggal",
+    "name:en": "Pok Tunggal Beach",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 310373275,
+  "center": {
+    "lat": -8.1821636,
+    "lon": 110.6832452
+  },
+  "tags": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Siung_Beach.JPG",
+    "lifeguard": "yes",
+    "name": "Pantai Siung",
+    "name:en": "Siung Beach",
+    "natural": "beach",
+    "surface": "sand",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 316773198,
+  "center": {
+    "lat": -7.8010269,
+    "lon": 110.3653152
+  },
+  "tags": {
+    "building": "yes",
+    "height": "6",
+    "historic": "monument",
+    "name": "Monument Serangan Oemoem 1 Maret"
+  }
+},
+{
+  "type": "way",
+  "id": 316773368,
+  "center": {
+    "lat": -7.8021436,
+    "lon": 110.3640156
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55122",
+    "addr:street": "Jalan Pangurakan",
+    "air_conditioning": "yes",
+    "fee": "yes",
+    "museum": "history",
+    "name": "Museum Sonobudoyo Unit I",
+    "opening_hours": "Tu-Th, Sa-Su 08:00-15:30; Fr 08:00-14:00",
+    "payment:cash": "yes",
+    "tourism": "museum",
+    "wikidata": "Q4271636",
+    "wikimedia_commons": "Category:Sonobudoyo Museum",
+    "wikipedia": "en:Sonobudoyo Museum"
+  }
+},
+{
+  "type": "way",
+  "id": 338498055,
+  "center": {
+    "lat": -7.8083192,
+    "lon": 110.3644231
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55131",
+    "addr:street": "Panembahan, Kecamatan Kraton, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55131",
+    "building": "yes",
+    "image": "https://photos.app.goo.gl/RzSfJFmXS9WibwRK8",
+    "museum": "history",
+    "name": "Museum Sri Sultan Hamengkubuwono IX",
+    "operator": "Pemerintah DIY",
+    "operator:type": "government",
+    "phone": "+62 822 4203 8280",
+    "tourism": "museum",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 340169800,
+  "center": {
+    "lat": -7.7748180,
+    "lon": 110.3871783
+  },
+  "tags": {
+    "addr:city": "Sleman",
+    "addr:street": "Jalan Colombo",
+    "building": "yes",
+    "building:levels": "1",
+    "building:roof": "asbestos",
+    "building:structure": "reinforced_masonry",
+    "building:use": "education",
+    "building:walls": "brick",
+    "museum": "history",
+    "name": "Museum Pendidikan Indonesia. MPI UNY",
+    "opening_hours": "Mo-Fr 08:00-15:30",
+    "operator": "MPI UNY",
+    "operator:type": "university",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q115809127"
+  }
+},
+{
+  "type": "way",
+  "id": 340887673,
+  "center": {
+    "lat": -7.7914096,
+    "lon": 110.2804672
+  },
+  "tags": {
+    "name": "Museum Memorial HM Soeharto",
+    "tourism": "museum",
+    "website": "http://hmsoeharto.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 352736738,
+  "center": {
+    "lat": -8.0000533,
+    "lon": 110.2511568
+  },
+  "tags": {
+    "name": "Pantai Goa Cemara",
+    "name:en": "Beach Goa Cemara",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 359047460,
+  "center": {
+    "lat": -7.8148117,
+    "lon": 110.4130774
+  },
+  "tags": {
+    "name": "Museum Wayang",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 361661917,
+  "center": {
+    "lat": -7.5976483,
+    "lon": 110.4233974
+  },
+  "tags": {
+    "name": "Museum Ullen Sentalu",
+    "name:en": "Ullen Sentalu Museum",
+    "tourism": "museum",
+    "website": "http://ullensentalu.com",
+    "wikidata": "Q3047067",
+    "wikipedia": "en:Ullen Sentalu Museum"
+  }
+},
+{
+  "type": "way",
+  "id": 362197954,
+  "center": {
+    "lat": -7.7819319,
+    "lon": 110.4021937
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "name": "Pesanggrahan Ambarukmo",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 362198001,
+  "center": {
+    "lat": -7.7822552,
+    "lon": 110.4021970
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "name": "Pesanggrahan Ambarukmo",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 363134991,
+  "center": {
+    "lat": -7.7816777,
+    "lon": 110.4146188
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Museum Geoteknologi Mineral",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 364062272,
+  "center": {
+    "lat": -8.1756466,
+    "lon": 110.6632618
+  },
+  "tags": {
+    "name": "Pantai Timang",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 364064740,
+  "center": {
+    "lat": -8.1862943,
+    "lon": 110.7002245
+  },
+  "tags": {
+    "area": "yes",
+    "name": "Pantai Watu Lumbung",
+    "natural": "beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 365440822,
+  "center": {
+    "lat": -7.7276601,
+    "lon": 110.4686931
+  },
+  "tags": {
+    "addr:city": "Sleman",
+    "addr:street": "Jalan Prambanan - Cangkringan",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Historia 24249",
+    "operator": "Komunitas Historia 24249",
+    "operator:type": "community",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863970"
+  }
+},
+{
+  "type": "way",
+  "id": 366603432,
+  "center": {
+    "lat": -7.6887865,
+    "lon": 110.3436641
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 369459609,
+  "center": {
+    "lat": -7.6343226,
+    "lon": 110.3567623
+  },
+  "tags": {
+    "archaeological_site": "temple",
+    "historic": "archaeological_site",
+    "name": "Situs Penampungan Turi"
+  }
+},
+{
+  "type": "way",
+  "id": 372482034,
+  "center": {
+    "lat": -7.8005295,
+    "lon": 110.3661376
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "building": "yes",
+    "fee": "yes",
+    "height": "8",
+    "name": "Diorama 1 Museum",
+    "roof:height": "3",
+    "roof:orientation": "along",
+    "roof:shape": "hipped",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 372482039,
+  "center": {
+    "lat": -7.7997670,
+    "lon": 110.3669405
+  },
+  "tags": {
+    "addr:postcode": "55122",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "email": "vrede_burg@yahoo.com",
+    "fee": "yes",
+    "height": "8",
+    "name": "Museum Fort Vredeburg (Diorama 4)",
+    "phone": "+62 27 4586 934",
+    "roof:height": "3",
+    "roof:orientation": "along",
+    "roof:shape": "hipped",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 372482041,
+  "center": {
+    "lat": -7.7998026,
+    "lon": 110.3662682
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55122",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "email": "vrede_burg@yahoo.com",
+    "fee": "yes",
+    "height": "16",
+    "name": "Museum Fort Vredeburg (Diorama 3)",
+    "phone": "+62 274 5869 34",
+    "roof:height": "3",
+    "roof:orientation": "along",
+    "roof:shape": "hipped",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 372482042,
+  "center": {
+    "lat": -7.8000920,
+    "lon": 110.3662620
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55122",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "email": "vrede_burg@yahoo.com",
+    "fee": "yes",
+    "height": "8",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "museum": "history",
+    "name": "Museum Fort Vredeburg (Diorama 2)",
+    "phone": "+62 274 5869 34",
+    "roof:height": "3",
+    "roof:orientation": "along",
+    "roof:shape": "hipped",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 414923412,
+  "center": {
+    "lat": -7.7891323,
+    "lon": 110.3233458
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "Kuburan Banikan"
+  }
+},
+{
+  "type": "way",
+  "id": 453610501,
+  "center": {
+    "lat": -7.9516282,
+    "lon": 110.5418844
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 463879159,
+  "center": {
+    "lat": -7.7556581,
+    "lon": 110.3955094
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Area Persawahan",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 463891572,
+  "center": {
+    "lat": -7.7528959,
+    "lon": 110.3990720
+  },
+  "tags": {
+    "leisure": "park",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 505629692,
+  "center": {
+    "lat": -7.6887935,
+    "lon": 110.3473987
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 505629706,
+  "center": {
+    "lat": -7.6885155,
+    "lon": 110.3469085
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 509815814,
+  "center": {
+    "lat": -7.7332952,
+    "lon": 110.3770169
+  },
+  "tags": {
+    "addr:city": "Sleman",
+    "addr:street": "Gang Riwolo",
+    "building": "yes",
+    "name": "Galeri Gambir",
+    "operator": "Galeri Gambir",
+    "tactile_paving": "no",
+    "tourism": "gallery",
+    "wheelchair": "no",
+    "wikidata": "Q115863962"
+  }
+},
+{
+  "type": "way",
+  "id": 511886319,
+  "center": {
+    "lat": -7.8074330,
+    "lon": 110.3955762
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Gajah",
+    "name:en": "elephant",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 511886321,
+  "center": {
+    "lat": -7.8086281,
+    "lon": 110.3948787
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Beruang",
+    "name:en": "Bear",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 511893862,
+  "center": {
+    "lat": -7.8086868,
+    "lon": 110.3946816
+  },
+  "tags": {
+    "attraction": "animal",
+    "name": "Harimau",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 525533339,
+  "center": {
+    "lat": -7.6011982,
+    "lon": 110.4357989
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "path",
+    "layer": "1",
+    "name": "Jembatan & Talang Plunyon Kalikuning",
+    "oneway": "no",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 529349093,
+  "center": {
+    "lat": -7.8037477,
+    "lon": 110.3666314
+  },
+  "tags": {
+    "alt_name": "Plengkung Wijilan",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Plengkung Tarunasura",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 530392853,
+  "center": {
+    "lat": -7.8035408,
+    "lon": 110.3237515
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:housenumber": "99",
+    "addr:place": "Ambarketawang",
+    "addr:postcode": "55184",
+    "addr:province": "Daerah Istimewa Jogjakarta",
+    "addr:street": "Jl.Ringroad Selatan",
+    "name": "Cagar Budaya Ambar Ketawang",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 530862903,
+  "center": {
+    "lat": -7.7897855,
+    "lon": 110.4177802
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Museum Engine R. Ahmad Imanullah",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 534582618,
+  "center": {
+    "lat": -7.8949128,
+    "lon": 110.3500234
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Dokter Wahidin Sudiro Husodo",
+    "building": "yes",
+    "museum": "art",
+    "name": "Museum Kerajinan Kulit Manding",
+    "operator": "Kelompok Sadar Wisata Desa Manding",
+    "operator:type": "community",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863455"
+  }
+},
+{
+  "type": "way",
+  "id": 534916995,
+  "center": {
+    "lat": -7.8685259,
+    "lon": 110.4052982
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Pleret",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Sejarah Purbakala Pleret",
+    "operator": "Pemerintah DIY",
+    "operator:type": "government",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q20426944",
+    "wikimedia_commons": "Category:Museum Sejarah Purbakala Pleret"
+  }
+},
+{
+  "type": "way",
+  "id": 534916996,
+  "center": {
+    "lat": -7.8685305,
+    "lon": 110.4053636
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Pleret",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Sejarah Purbakala Pleret",
+    "operator": "Pemerintah DIY",
+    "operator:type": "government",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q20426944",
+    "wikimedia_commons": "Category:Museum Sejarah Purbakala Pleret"
+  }
+},
+{
+  "type": "way",
+  "id": 535626034,
+  "center": {
+    "lat": -7.7503745,
+    "lon": 110.4105809
+  },
+  "tags": {
+    "description": "tempat bermain dan taman untuk anak2 desa karangasem",
+    "layer": "1",
+    "leisure": "park",
+    "name": "Taman Karangasem",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 535644944,
+  "center": {
+    "lat": -7.7554237,
+    "lon": 110.4074519
+  },
+  "tags": {
+    "layer": "1",
+    "leisure": "park",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 535644945,
+  "center": {
+    "lat": -7.7499558,
+    "lon": 110.4040277
+  },
+  "tags": {
+    "amenity": "school",
+    "description": "Taman depan SD minomartani",
+    "name": "SDN Sarikarya",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 535644947,
+  "center": {
+    "lat": -7.7490065,
+    "lon": 110.4023117
+  },
+  "tags": {
+    "layer": "-1",
+    "leisure": "park",
+    "name": "taman kecil",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 535893917,
+  "center": {
+    "lat": -7.9246770,
+    "lon": 110.3082443
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Samas",
+    "building": "yes",
+    "museum": "art",
+    "name": "Museum Wayang Beber Sekartaji",
+    "operator": "Indra Suroinggeno",
+    "operator:type": "private",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863427"
+  }
+},
+{
+  "type": "way",
+  "id": 535944235,
+  "center": {
+    "lat": -7.8285420,
+    "lon": 110.3573210
+  },
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "addr:street": "Ring Road Selatan",
+    "building": "yes",
+    "name": "Pendhapa Art Space",
+    "phone": "+62 851-0249-2828",
+    "tourism": "gallery",
+    "website": "pendhapaartspace.com"
+  }
+},
+{
+  "type": "way",
+  "id": 536271996,
+  "center": {
+    "lat": -7.7452470,
+    "lon": 110.4123570
+  },
+  "tags": {
+    "landuse": "meadow",
+    "name": "Taman",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 536275158,
+  "center": {
+    "lat": -7.7525102,
+    "lon": 110.3948798
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "taman sekolah",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 536277813,
+  "center": {
+    "lat": -7.7487677,
+    "lon": 110.4082506
+  },
+  "tags": {
+    "description": "taman dari sekolahan muhamadiyah",
+    "leisure": "park",
+    "name": "Taman sekolah",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 536653255,
+  "center": {
+    "lat": -7.7460016,
+    "lon": 110.4142024
+  },
+  "tags": {
+    "description": "taman di daerah candi gebang",
+    "leisure": "park",
+    "name": "taman kecil",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 536653257,
+  "center": {
+    "lat": -7.7491578,
+    "lon": 110.4097150
+  },
+  "tags": {
+    "description": "tempat bermain dan taman untuk anak2 desa karangasem",
+    "leisure": "park",
+    "name": "Taman mungil",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 536904355,
+  "center": {
+    "lat": -7.7499293,
+    "lon": 110.4090077
+  },
+  "tags": {
+    "description": "tempat bermain dan taman untuk anak2 desa karangasem",
+    "leisure": "park",
+    "level": "1",
+    "name": "Playground",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 537066495,
+  "center": {
+    "lat": -7.8144158,
+    "lon": 110.3605057
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Telkom Pugeran"
+  }
+},
+{
+  "type": "way",
+  "id": 537202833,
+  "center": {
+    "lat": -7.7515031,
+    "lon": 110.4161522
+  },
+  "tags": {
+    "historic": "ruins",
+    "historic:civilization": "hinduism",
+    "landmark": "yes",
+    "leisure": "park",
+    "name": "Kompleks candi gebang",
+    "name:jv": "ꦕꦤ꧀ꦝꦶꦒꦼꦧꦁ",
+    "religion": "hindu",
+    "tourism": "attraction",
+    "wikipedia": "en:Gebang"
+  }
+},
+{
+  "type": "way",
+  "id": 537403314,
+  "center": {
+    "lat": -7.7550816,
+    "lon": 110.3947555
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Taman Kuliner Utara",
+    "note": "Daerah tempat taman kumpul2 keluarga",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 537899176,
+  "center": {
+    "lat": -7.7532832,
+    "lon": 110.4095405
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Taman Dero",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 538037888,
+  "center": {
+    "lat": -7.7457312,
+    "lon": 110.3993248
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Tugu garuda baca buku"
+  }
+},
+{
+  "type": "way",
+  "id": 541539351,
+  "center": {
+    "lat": -7.8002996,
+    "lon": 110.3663366
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "historic": "monument",
+    "wall": "castle_wall"
+  }
+},
+{
+  "type": "way",
+  "id": 542298637,
+  "center": {
+    "lat": -7.8078169,
+    "lon": 110.3636099
+  },
+  "tags": {
+    "historic": "castle",
+    "name": "Karaton Ngayogyakarta Hadiningrat",
+    "name:en": "Royal Palace of Yogyakarta",
+    "name:id": "Keraton Ngayogyakarta Hadiningrat",
+    "name:jv": "ꦏꦝꦠꦺꦴꦤ꧀ꦔꦪꦺꦴꦒꦾꦏꦂꦠꦲꦢꦶꦤꦶꦁꦫꦠ꧀",
+    "name:zh": "日惹皇宫",
+    "opening_hours": "Tu-Su 08:30-14:30",
+    "tourism": "museum",
+    "website": "https://www.kratonjogja.id/",
+    "wikidata": "Q10778917",
+    "wikimedia_commons": "Category:Kraton of Yogyakarta",
+    "wikipedia": "en:Kraton Ngayogyakarta Hadiningrat"
+  }
+},
+{
+  "type": "way",
+  "id": 549662633,
+  "center": {
+    "lat": -7.8099778,
+    "lon": 110.3591268
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55133",
+    "area": "yes",
+    "name": "Taman Sari Water Castle",
+    "name:jv": "ꦠꦩꦤ꧀ ꦱꦫꦶ",
+    "start_date": "1765/9",
+    "tourism": "attraction",
+    "wikidata": "Q3135945",
+    "wikimedia_commons": "Category:Taman Sari (Yogyakarta)",
+    "wikipedia": "id:Taman Sari Yogyakarta",
+    "wikipedia:en": "Taman Sari (Yogyakarta)"
+  }
+},
+{
+  "type": "way",
+  "id": 561984573,
+  "center": {
+    "lat": -7.7659272,
+    "lon": 110.3551883
+  },
+  "tags": {
+    "name": "Sindu Kusuma Edupark",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 610114066,
+  "center": {
+    "lat": -7.8027901,
+    "lon": 110.3657112
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:street": "Jalan Alun Alun Utara",
+    "building": "yes",
+    "name": "Jogja Gallery",
+    "operator": "Jogja Gallery",
+    "tactile_paving": "yes",
+    "tourism": "gallery",
+    "wheelchair": "yes",
+    "wikidata": "Q115156609"
+  }
+},
+{
+  "type": "way",
+  "id": 610354312,
+  "center": {
+    "lat": -7.7992139,
+    "lon": 110.3538439
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55253",
+    "addr:street": "Pakuncen, Wirobrajan, Yogyakarta City, Special Region of Yogyakarta 55253",
+    "name": "Amri Yahya",
+    "tourism": "museum",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 610410080,
+  "center": {
+    "lat": -7.8053392,
+    "lon": 110.3980270
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Museum Satwa Gembira Loka Zoo",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 612884365,
+  "center": {
+    "lat": -7.9189332,
+    "lon": 110.3196047
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Ngringinan",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Bantul Masa Belanda",
+    "operator": "Desa Wisata Ngringinan",
+    "operator:type": "community",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863411"
+  }
+},
+{
+  "type": "way",
+  "id": 612942025,
+  "center": {
+    "lat": -7.7836123,
+    "lon": 110.4152098
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Pesawat"
+  }
+},
+{
+  "type": "way",
+  "id": 613199447,
+  "center": {
+    "lat": -7.8056213,
+    "lon": 110.3410209
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan IKIP PGRI",
+    "building": "yes",
+    "museum": "history",
+    "name": "Mus",
+    "operator": "Museorium Sejarah Universitas PGRI Yogyakarta",
+    "operator:type": "university",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863653"
+  }
+},
+{
+  "type": "way",
+  "id": 613241284,
+  "center": {
+    "lat": -7.8200044,
+    "lon": 110.3395997
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Kersan",
+    "building": "yes",
+    "name": "Museum dan Tanah Liat",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 613354731,
+  "center": {
+    "lat": -7.7892112,
+    "lon": 110.4167942
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "name": "Gedung Boediarjo",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 613354736,
+  "center": {
+    "lat": -7.7897180,
+    "lon": 110.4162044
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "museum": "military",
+    "name": "Museum Pusat TNI-AU Dirgantara Mandala",
+    "opening_hours": "Mo-Su 08:00-16:00",
+    "payment:cash": "yes",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 613425863,
+  "center": {
+    "lat": -7.8081953,
+    "lon": 110.3571027
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Ndalem Kaneman",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 613593758,
+  "center": {
+    "lat": -7.9243964,
+    "lon": 110.3715199
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:postcode": "55782",
+    "addr:street": "Candran",
+    "building": "yes",
+    "museum": "agriculture",
+    "name": "Museum Tani Jawa Indonesia",
+    "operator": "Departemen Pariwisata, Pendidikan, dan Kebudayaan Indonesia",
+    "operator:type": "government",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q13095247",
+    "wikipedia": "en:Museum Tani Jawa Indonesia"
+  }
+},
+{
+  "type": "way",
+  "id": 613706990,
+  "center": {
+    "lat": -7.8595973,
+    "lon": 110.4093142
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Samas",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Padepokan Sumber Karahayon",
+    "operator": "Yayasan Keluarga Hondodento",
+    "operator:type": "private",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q97308863",
+    "wikimedia_commons": "Category:Museum Padepokan Sumber Karahayon",
+    "wikipedia": "id:Museum Padepokan Sumber Karahayon"
+  }
+},
+{
+  "type": "way",
+  "id": 614683140,
+  "center": {
+    "lat": -7.9088628,
+    "lon": 110.3127276
+  },
+  "tags": {
+    "addr:postcode": "55761",
+    "addr:street": "Karangasem, Gilangharjo, Pandak, Bantul Regency, Special Region of Yogyakarta",
+    "building": "yes",
+    "name": "Doellapangan Jodog Art Gallery",
+    "opening_hours": "Mo-Su 16:00-20:00",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 620546188,
+  "center": {
+    "lat": -7.7814360,
+    "lon": 110.5049220
+  },
+  "tags": {
+    "contact:whatsapp": "+6282133309120",
+    "image": "https://tebingbreksi.com/wp-content/uploads/2020/10/pagihari.jpg",
+    "name": "Tebing Breksi",
+    "name:en": "Breksi Cliff",
+    "name:fr": "Falaises de Brèches",
+    "opening_hours": "Tu-Su 07:00-22:00; Mo 07:00-18:00",
+    "tourism": "theme_park",
+    "website": "https://tebingbreksi.com",
+    "wikimedia_commons": "File:Lahan_parkir_dan_amfiteater_di_Tebing_Breksi_Yogyakarta.jpg",
+    "wikipedia": "id:Tebing Breksi"
+  }
+},
+{
+  "type": "way",
+  "id": 620576281,
+  "center": {
+    "lat": -7.8154822,
+    "lon": 110.3492132
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Gallery Ruang Pameran SMSR",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 627389150,
+  "center": {
+    "lat": -7.6894264,
+    "lon": 110.3428270
+  },
+  "tags": {
+    "description": "tugu ayam",
+    "historic": "monument",
+    "name": "tugu ayam murangan"
+  }
+},
+{
+  "type": "way",
+  "id": 627390322,
+  "center": {
+    "lat": -7.6887403,
+    "lon": 110.3469894
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "murangan"
+  }
+},
+{
+  "type": "way",
+  "id": 627926482,
+  "center": {
+    "lat": -8.1342145,
+    "lon": 110.5577541
+  },
+  "tags": {
+    "name": "Pantai Porok",
+    "natural": "beach",
+    "surface": "sand",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 627926483,
+  "center": {
+    "lat": -8.1361810,
+    "lon": 110.5627768
+  },
+  "tags": {
+    "name": "Pantai Lolang",
+    "natural": "beach",
+    "surface": "sand",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 628059813,
+  "center": {
+    "lat": -7.6885633,
+    "lon": 110.3472165
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Toko Bear Hug"
+  }
+},
+{
+  "type": "way",
+  "id": 629374560,
+  "center": {
+    "lat": -7.8188671,
+    "lon": 110.3668754
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:housenumber": "50",
+    "addr:street": "Jalan Tirtodipuran",
+    "building": "yes",
+    "name": "Tirtodipuran Link",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 633581891,
+  "center": {
+    "lat": -7.7498704,
+    "lon": 110.3862328
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "MOnumen Burung Garuda"
+  }
+},
+{
+  "type": "way",
+  "id": 664978429,
+  "center": {
+    "lat": -8.1371545,
+    "lon": 110.5711953
+  },
+  "tags": {
+    "name": "Pantai Sangleng",
+    "natural": "beach",
+    "surface": "sand",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 739731309,
+  "center": {
+    "lat": -7.8276408,
+    "lon": 110.3605826
+  },
+  "tags": {
+    "alt_name": "Kandang Menjangan",
+    "building": "yes",
+    "height": "10",
+    "historic": "yes",
+    "name": "Panggung Krapyak",
+    "tourism": "attraction",
+    "wikidata": "Q31173879",
+    "wikimedia_commons": "Category:Panggung Krapyak",
+    "wikipedia": "id:Panggung Krapyak"
+  }
+},
+{
+  "type": "way",
+  "id": 818719578,
+  "center": {
+    "lat": -7.8131259,
+    "lon": 110.3221041
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Satu Abad Muhammadiyah"
+  }
+},
+{
+  "type": "way",
+  "id": 886386380,
+  "center": {
+    "lat": -7.8585341,
+    "lon": 110.1589520
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 901423636,
+  "center": {
+    "lat": -7.7838011,
+    "lon": 110.5117355
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "charge": "Rp7.000 for Local;Rp15.000 for Foreigners",
+    "fee": "yes",
+    "historic": "archaeological_site",
+    "name": "Candi Ijo",
+    "name:en": "Ijo Temple",
+    "name:jv": "ꦕꦤ꧀ꦝꦶ​ꦆꦗꦺꦴ",
+    "protect_class": "6",
+    "religion": "hindu",
+    "wikimedia_commons": "File:Sambirejo, Prambanan, Sleman Regency, Special Region of Yogyakarta, Indonesia - panoramio.jpg",
+    "wikipedia": "id:Candi Ijo"
+  }
+},
+{
+  "type": "way",
+  "id": 928792511,
+  "center": {
+    "lat": -7.8127956,
+    "lon": 110.3561342
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "bastion",
+    "historic": "fort",
+    "name": "Pojok Beteng Kulon",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 941653656,
+  "center": {
+    "lat": -7.8004111,
+    "lon": 110.4069147
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 943499971,
+  "center": {
+    "lat": -7.8068443,
+    "lon": 110.2358640
+  },
+  "tags": {
+    "alt_name": "This Earth of Mankind",
+    "building": "museum",
+    "building:levels": "2",
+    "description": "Set rumah film Bumi Manusia yang dibuka untuk museum dan wisata",
+    "fee": "yes",
+    "name": "Roemah Annelis",
+    "name:en": "The House of Annelis",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 951717293,
+  "center": {
+    "lat": -7.8484806,
+    "lon": 110.4785863
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Resto HeHa sky view",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1011941918,
+  "center": {
+    "lat": -7.9197465,
+    "lon": 110.3919982
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Wukirsari",
+    "building": "yes",
+    "museum": "art",
+    "name": "Museum Seniman Giri Sapto",
+    "operator": "Yayasan Museum Seniman Giri Saptop",
+    "operator:type": "association",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863395"
+  }
+},
+{
+  "type": "way",
+  "id": 1018225857,
+  "center": {
+    "lat": -7.7146662,
+    "lon": 110.4634079
+  },
+  "tags": {
+    "addr:city": "Sleman",
+    "addr:street": "Kaliwaru",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Plataran",
+    "operator": "Komunitas Historia 24249",
+    "operator:type": "community",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863986"
+  }
+},
+{
+  "type": "way",
+  "id": 1020166732,
+  "center": {
+    "lat": -7.8685337,
+    "lon": 110.4052159
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Pleret",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Sejarah Purbakala Pleret",
+    "operator": "Pemerintah DIY",
+    "operator:type": "government",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q20426944",
+    "wikimedia_commons": "Category:Museum Sejarah Purbakala Pleret"
+  }
+},
+{
+  "type": "way",
+  "id": 1020166733,
+  "center": {
+    "lat": -7.8686036,
+    "lon": 110.4052992
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Pleret",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Sejarah Purbakala Pleret",
+    "operator": "Pemerintah DIY",
+    "operator:type": "government",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q20426944",
+    "wikimedia_commons": "Category:Museum Sejarah Purbakala Pleret"
+  }
+},
+{
+  "type": "way",
+  "id": 1032826892,
+  "center": {
+    "lat": -7.8656489,
+    "lon": 110.3216413
+  },
+  "tags": {
+    "name": "Tegaldowo",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1095304135,
+  "center": {
+    "lat": -7.8494330,
+    "lon": 110.4781685
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:colour": "blue",
+    "name": "Resto HeHa sky view",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "toilets:wheelchair": "limited",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1096161602,
+  "center": {
+    "lat": -7.9582521,
+    "lon": 110.5653387
+  },
+  "tags": {
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1096161603,
+  "center": {
+    "lat": -7.9581189,
+    "lon": 110.5506162
+  },
+  "tags": {
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1096500325,
+  "center": {
+    "lat": -7.7831386,
+    "lon": 110.3672176
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "description": "Memorial tugu golong gilig yang pernah ada di lokasi Tugu Pal Putih (Tugu Jogja) sekarang. Sebelum Tugu Pal Putih dibangun, Tugu Golong Gilig ini telah ada sebelumnya.\n\nTugu Golong Gilig dibangun tahun 1755 semasa pemerintahan Sri Sultan Hamengkubuwana I",
+    "historic": "memorial",
+    "material": "composite",
+    "memorial": "memorial",
+    "name": "Miniatur Tugu Golong Gilig",
+    "source": "survey;local knowledge",
+    "website": "http://kebudayaan.kemendikbud.go.id/bpcbyogyakarta/tugu-golong-gilig-pal-putih/"
+  }
+},
+{
+  "type": "way",
+  "id": 1099497133,
+  "center": {
+    "lat": -7.7281753,
+    "lon": 110.3592266
+  },
+  "tags": {
+    "name": "Jogja Exotarium Mini Zoo",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "way",
+  "id": 1111990755,
+  "center": {
+    "lat": -7.8012763,
+    "lon": 110.3496005
+  },
+  "tags": {
+    "addr:city": "Kabupaten Bantul",
+    "addr:housenumber": "No.69",
+    "addr:postcode": "55182",
+    "addr:street": "Jl. R. E. Martadinata No.69, Wirobrajan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55182",
+    "building": "yes",
+    "museum": "military",
+    "name": "Museum Bahari Yogyakarta",
+    "operator": "TNI AL",
+    "operator:type": "military",
+    "phone": "+62 274 3766 91",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q109483737"
+  }
+},
+{
+  "type": "way",
+  "id": 1124348063,
+  "center": {
+    "lat": -7.7689714,
+    "lon": 110.3824043
+  },
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "addr:postcode": "55281",
+    "addr:street": "Jalan Olahraga",
+    "building": "yes",
+    "museum": "nature",
+    "name": "Museum Serangga UGM",
+    "operator": "Universitas Gadjah Mada",
+    "operator:type": "university",
+    "tactile_paving": "yes",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115805647"
+  }
+},
+{
+  "type": "way",
+  "id": 1124378046,
+  "center": {
+    "lat": -7.7842568,
+    "lon": 110.3709444
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55224",
+    "addr:street": "Jalan Nyoman Oka",
+    "building": "yes",
+    "museum": "history",
+    "name": "Romo Mangun Museum",
+    "operator": "Warga",
+    "operator:type": "public",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q65212195"
+  }
+},
+{
+  "type": "way",
+  "id": 1124378830,
+  "center": {
+    "lat": -7.7758076,
+    "lon": 110.3485871
+  },
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "addr:street": "Jalan Sejahtera Green Garden",
+    "building": "yes",
+    "museum": "art",
+    "name": "Andi Bayou Museum",
+    "operator": "Andi Bayou",
+    "operator:type": "private",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115811110"
+  }
+},
+{
+  "type": "way",
+  "id": 1124380002,
+  "center": {
+    "lat": -7.7865197,
+    "lon": 110.3514887
+  },
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "addr:street": "Jalan Kamboja",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Monumen Pangeran Diponegoro Sasana Wiratama",
+    "name:etymology:wikidata": "Q28899",
+    "name:etymology:wikipedia": "id:Diponegoro",
+    "operator": "Yayasan Sasana Wiratama",
+    "operator:type": "association",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "limited",
+    "wikidata": "Q12499654",
+    "wikipedia": "en:Sasana Wiratama"
+  }
+},
+{
+  "type": "way",
+  "id": 1124727278,
+  "center": {
+    "lat": -7.8084814,
+    "lon": 110.3629356
+  },
+  "tags": {
+    "area": "yes",
+    "museum": "history",
+    "name": "Museum Sidik Martowidjojo",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1124727877,
+  "center": {
+    "lat": -7.8041536,
+    "lon": 110.3662283
+  },
+  "tags": {
+    "addr:street": "Jl. Wijilan No.27D, Panembahan, Kecamatan Kraton, Kota Yogyakarta, Daerah Istimewa Yogyakarta",
+    "name": "Museum Sonobudoyo Unit II",
+    "tourism": "museum",
+    "wikidata": "Q19746488"
+  }
+},
+{
+  "type": "way",
+  "id": 1124774229,
+  "center": {
+    "lat": -7.9508357,
+    "lon": 110.5432199
+  },
+  "tags": {
+    "addr:city": "Gunung Kidul",
+    "addr:street": "Banaran",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Radio AURI PC 2",
+    "operator": "TNI AU",
+    "operator:type": "military",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q97523806",
+    "wikipedia": "id:Monumen Stasiun Radio PHB AURI PC-2"
+  }
+},
+{
+  "type": "way",
+  "id": 1124774604,
+  "center": {
+    "lat": -7.8934805,
+    "lon": 110.5469901
+  },
+  "tags": {
+    "addr:city": "Gunungkidul",
+    "addr:street": "Jalan Raya Wonosari - Yogyakarta",
+    "building": "yes",
+    "museum": "nature",
+    "name": "Museum Kayu Wanagama",
+    "operator": "Fakultas Kehutanan Universitas Gadjah Mada",
+    "operator:type": "university",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q97195115",
+    "wikipedia": "id:Museum Kayu Wanagama"
+  }
+},
+{
+  "type": "way",
+  "id": 1124789070,
+  "center": {
+    "lat": -7.9090434,
+    "lon": 110.3418229
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Sultan Agung",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Rumah Garuda",
+    "operator": "Nanang R. Hidayat",
+    "operator:type": "private",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q115863446"
+  }
+},
+{
+  "type": "way",
+  "id": 1124793069,
+  "center": {
+    "lat": -7.8341771,
+    "lon": 110.3838140
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:street": "Ring Road Selatan",
+    "building": "yes",
+    "museum": "local",
+    "name": "Museum Muhammadiyah",
+    "operator": "Universitas Ahmad Dahlan",
+    "operator:type": "university",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q115863555"
+  }
+},
+{
+  "type": "way",
+  "id": 1124795346,
+  "center": {
+    "lat": -7.8438823,
+    "lon": 110.3622929
+  },
+  "tags": {
+    "addr:city": "Bantul",
+    "addr:street": "Jalan Parangtritis",
+    "building": "yes",
+    "museum": "history",
+    "name": "Museum Sejarah Jawa",
+    "operator": "History of Java Museum",
+    "operator:type": "business",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q99450344",
+    "wikimedia_commons": "Category:History of Java Museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1152817623,
+  "center": {
+    "lat": -7.8040076,
+    "lon": 110.3690996
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "bastion",
+    "historic": "fort",
+    "name": "Pojok Beteng Lor Wetan",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1182057239,
+  "center": {
+    "lat": -7.8243658,
+    "lon": 110.1243885
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Peresmian Waduk Sermo"
+  }
+},
+{
+  "type": "way",
+  "id": 1223399495,
+  "center": {
+    "lat": -7.8314797,
+    "lon": 110.3944568
+  },
+  "tags": {
+    "addr:city": "Kota Yogyakarta",
+    "landuse": "commercial",
+    "name": "Kawasan Wisata Bendhung Lepen",
+    "operator": "Kelompok Sadar Wisata Bendhung Lepen Kelurahan Giwangan",
+    "operator:type": "community",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1264595113,
+  "center": {
+    "lat": -7.7484951,
+    "lon": 110.4916147
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/642/",
+    "historic": "archaeological_site",
+    "name": "Prambanan Temple Compounds",
+    "name:id": "Kompleks Candi Prambanan",
+    "name:nl": "Prambanan Tempelcomplex",
+    "protect_class": "6",
+    "ref:whc": "642",
+    "whc:criteria": "(i)(iv)",
+    "whc:inscription_date": "1991",
+    "wikidata": "Q84403674",
+    "wikipedia": "en:Prambanan Temple Compounds"
+  }
+},
+{
+  "type": "way",
+  "id": 1264832884,
+  "center": {
+    "lat": -7.7522260,
+    "lon": 110.4915297
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "Candi Prambanan",
+    "name:jv": "ꦕꦟ꧀ꦝꦶꦥꦿꦩ꧀ꦧꦤꦤ꧀",
+    "religion": "hindu",
+    "wikipedia": "en:Prambanan"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965330,
+  "center": {
+    "lat": -7.7705115,
+    "lon": 110.4889181
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "historic": "archaeological_site",
+    "name": "Kawasan Candi Ratu Boko",
+    "name:en": "Ratu Boko",
+    "name:jv": "ꦫꦠꦸꦧꦏ",
+    "protect_class": "6",
+    "wikipedia": "en:Ratu Boko"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965331,
+  "center": {
+    "lat": -7.7702174,
+    "lon": 110.4893611
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965332,
+  "center": {
+    "lat": -7.7702099,
+    "lon": 110.4891424
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965333,
+  "center": {
+    "lat": -7.7688703,
+    "lon": 110.4883964
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965334,
+  "center": {
+    "lat": -7.7689693,
+    "lon": 110.4887394
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965335,
+  "center": {
+    "lat": -7.7719289,
+    "lon": 110.4915398
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965336,
+  "center": {
+    "lat": -7.7721156,
+    "lon": 110.4915116
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965337,
+  "center": {
+    "lat": -7.7716367,
+    "lon": 110.4903793
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264965338,
+  "center": {
+    "lat": -7.7719305,
+    "lon": 110.4908670
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264971847,
+  "center": {
+    "lat": -7.7695812,
+    "lon": 110.4893023
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264971848,
+  "center": {
+    "lat": -7.7692696,
+    "lon": 110.4893765
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1264976871,
+  "center": {
+    "lat": -7.7694059,
+    "lon": 110.4883913
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265216536,
+  "center": {
+    "lat": -7.7757531,
+    "lon": 110.4972951
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265216537,
+  "center": {
+    "lat": -7.7756444,
+    "lon": 110.4972976
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265216541,
+  "center": {
+    "lat": -7.7755232,
+    "lon": 110.4970363
+  },
+  "tags": {
+    "archaeological_site": "temple",
+    "boundary": "protected_area",
+    "historic": "archaeological_site",
+    "name": "Candi Barong",
+    "name:en": "Barong Temple",
+    "name:id": "Candi Barong",
+    "name:jv": "ꦕꦤ꧀ꦝꦶꦧꦫꦺꦴꦁ",
+    "protect_class": "6",
+    "religion": "hindu",
+    "wikipedia": "en:Barong Temple"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217952,
+  "center": {
+    "lat": -7.7834664,
+    "lon": 110.5114960
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217953,
+  "center": {
+    "lat": -7.7836648,
+    "lon": 110.5112467
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217954,
+  "center": {
+    "lat": -7.7834695,
+    "lon": 110.5110572
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217955,
+  "center": {
+    "lat": -7.7836722,
+    "lon": 110.5118360
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217956,
+  "center": {
+    "lat": -7.7837625,
+    "lon": 110.5118341
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217957,
+  "center": {
+    "lat": -7.7838604,
+    "lon": 110.5118346
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265217958,
+  "center": {
+    "lat": -7.7837705,
+    "lon": 110.5120325
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437908,
+  "center": {
+    "lat": -7.7779595,
+    "lon": 110.4941939
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437909,
+  "center": {
+    "lat": -7.7780499,
+    "lon": 110.4941928
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437910,
+  "center": {
+    "lat": -7.7781310,
+    "lon": 110.4938214
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437911,
+  "center": {
+    "lat": -7.7781419,
+    "lon": 110.4941805
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437912,
+  "center": {
+    "lat": -7.7781420,
+    "lon": 110.4940721
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437913,
+  "center": {
+    "lat": -7.7781431,
+    "lon": 110.4939707
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437914,
+  "center": {
+    "lat": -7.7781440,
+    "lon": 110.4938827
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1265437915,
+  "center": {
+    "lat": -7.7779935,
+    "lon": 110.4940444
+  },
+  "tags": {
+    "building": "temple",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1266063992,
+  "center": {
+    "lat": -7.8145211,
+    "lon": 110.3683690
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "bastion",
+    "historic": "fort",
+    "name": "Pojok Beteng Wetan",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1266553557,
+  "center": {
+    "lat": -7.8002998,
+    "lon": 110.3663376
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Yogyakarta",
+    "addr:street": "Jalan Margo Mulyo",
+    "building:walls": "brick",
+    "castle_type": "fortress",
+    "fee": "yes",
+    "height": "10",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Fort_Vredeburg%2C_Yogyakarta%2C_Indonesia.JPG/640px-Fort_Vredeburg%2C_Yogyakarta%2C_Indonesia.JPG",
+    "name": "Benteng Vredeburg",
+    "tourism": "museum",
+    "wikidata": "Q2551916",
+    "wikimedia_commons": "Category:Fort Vredeburg Museum",
+    "wikipedia": "en:Fort Vredeburg Museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1266561614,
+  "center": {
+    "lat": -7.8006699,
+    "lon": 110.3662557
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "historic": "monument",
+    "wall": "castle_wall"
+  }
+},
+{
+  "type": "way",
+  "id": 1266561615,
+  "center": {
+    "lat": -7.8008521,
+    "lon": 110.3669718
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "historic": "monument",
+    "wall": "castle_wall"
+  }
+},
+{
+  "type": "way",
+  "id": 1266561616,
+  "center": {
+    "lat": -7.8001614,
+    "lon": 110.3663564
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "historic": "monument",
+    "wall": "castle_wall"
+  }
+},
+{
+  "type": "way",
+  "id": 1340667742,
+  "center": {
+    "lat": -7.8403724,
+    "lon": 110.6701250
+  },
+  "tags": {
+    "area": "yes",
+    "name": "Wisata Watu Gendong",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1350892849,
+  "center": {
+    "lat": -7.5767821,
+    "lon": 110.4547378
+  },
+  "tags": {
+    "direction": "90-270",
+    "name": "Bukit Klangon",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 1359400929,
+  "center": {
+    "lat": -7.8300271,
+    "lon": 110.3802822
+  },
+  "tags": {
+    "historic": "memorial"
+  }
+},
+{
+  "type": "way",
+  "id": 1376985266,
+  "center": {
+    "lat": -7.8431469,
+    "lon": 110.1644357
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1376985267,
+  "center": {
+    "lat": -7.8431516,
+    "lon": 110.1645281
+  },
+  "tags": {
+    "building": "yes",
+    "description": "Cagar Budaya eks pengepul tanaman tom atau nila (indigo vera) Bulurejo",
+    "museum": "history",
+    "name": "Cagar Budaya Bulurejo",
+    "name:jv": "ꦕꦒꦂꦧꦸꦢꦪꦧꦸꦭꦸꦉꦗꦺꦴ",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1376985274,
+  "center": {
+    "lat": -7.8427429,
+    "lon": 110.1644794
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1379220190,
+  "center": {
+    "lat": -7.8092323,
+    "lon": 110.3344297
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Patung Semar Kalibayem"
+  }
+},
+{
+  "type": "way",
+  "id": 1388767663,
+  "center": {
+    "lat": -7.8024153,
+    "lon": 110.3755882
+  },
+  "tags": {
+    "name": "Museum Sasmitaloka Panglima Besar Jenderal Sudirman",
+    "name:etymology:wikidata": "Q2367329",
+    "name:etymology:wikipedia": "id:Soedirman",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1420446744,
+  "center": {
+    "lat": -7.8305557,
+    "lon": 110.3938054
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Kawasan Wisata Dermaga Cinta",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1421137084,
+  "center": {
+    "lat": -7.8061686,
+    "lon": 110.2364265
+  },
+  "tags": {
+    "area": "yes",
+    "contact:instagram": "gamplong_studio",
+    "contact:phone": "+6287823682000",
+    "name": "Gamplong Studio",
+    "opening_hours": "Mo-Su 08:00-17:00",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1446791156,
+  "center": {
+    "lat": -7.7759968,
+    "lon": 110.3760649
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 1453704929,
+  "center": {
+    "lat": -7.7898924,
+    "lon": 110.4143272
+  },
+  "tags": {
+    "historic": "memorial"
+  }
+},
+{
+  "type": "way",
+  "id": 1472297226,
+  "center": {
+    "lat": -7.9056113,
+    "lon": 110.3167073
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Monumen Stoomwals"
+  }
+},
+{
+  "type": "way",
+  "id": 1536549143,
+  "center": {
+    "lat": -8.0252299,
+    "lon": 110.3394296
+  },
+  "tags": {
+    "building": "construction",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 1540170145,
+  "center": {
+    "lat": -7.8427284,
+    "lon": 110.4845470
+  },
+  "tags": {
+    "area": "yes",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "relation",
+  "id": 8972809,
+  "center": {
+    "lat": -7.8087759,
+    "lon": 110.3592105
+  },
+  "tags": {
+    "building": "mosque",
+    "name": "Masjid Sumur Gumuling",
+    "name:en": "Underground Mosque",
+    "tourism": "attraction",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9985968,
+  "center": {
+    "lat": -7.7846499,
+    "lon": 110.3710918
+  },
+  "tags": {
+    "addr:city": "Yogyakarta",
+    "addr:postcode": "55224",
+    "addr:street": "Jalan Faridan Muridan Noto",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "fee": "no",
+    "name": "Museum Sandi",
+    "opening_hours": "Tu-Su 09:00-15:00",
+    "tactile_paving": "no",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wheelchair": "limited",
+    "wikidata": "Q12499666"
+  }
+}
+
+  ]
+}

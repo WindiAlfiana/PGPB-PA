@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="22dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informasi Destinasi"
+            android:textColor="#176B56"
+            android:textSize="15sp"
+            android:layout_marginBottom="20dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="22dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:id="@+id/tvDetailName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nama Destinasi"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:textColor="#176B56"/>
+
+                <TextView
+                    android:id="@+id/tvDetailCategory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kategori"
+                    android:textColor="#D18C26"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10dp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E5EAE5"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- BAGIAN LOKASI -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LOKASI"
+                    android:textStyle="bold"
+                    android:textColor="#176B56"/>
+
+                <!-- Wadah alamat -->
+                <LinearLayout
+                    android:id="@+id/layoutDetailAddress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tvDetailAddress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#56645C"
+                        android:layout_marginTop="7dp"/>
+
+                </LinearLayout>
+
+                <!-- Koordinat tetap ditampilkan -->
+                <TextView
+                    android:id="@+id/tvDetailCoordinate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Koordinat"
+                    android:textColor="#56645C"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvAdditionalInfoTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="INFORMASI TAMBAHAN"
+                    android:textStyle="bold"
+                    android:textColor="#176B56"
+                    android:layout_marginTop="23dp"/>
+
+                <TextView
+                    android:id="@+id/tvDetailDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Deskripsi destinasi"
+                    android:textColor="#56645C"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvDetailHours"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Jam operasional"
+                    android:textColor="#56645C"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvDetailWebsite"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Website"
+                    android:textColor="#176B56"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Tombol favorit -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDetailFavorite"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="♡ Simpan ke Favorit"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#176B56"
+            app:cornerRadius="15dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Tombol bagikan -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShareDestination"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Bagikan Informasi Destinasi"
+            android:textColor="#176B56"
+            android:textAllCaps="false"
+            app:backgroundTint="#E4EFE9"
+            app:cornerRadius="15dp"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Tombol rute -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDetailRoute"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Lihat Rute ke Destinasi"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            app:backgroundTint="#176B56"
+            app:cornerRadius="15dp"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
